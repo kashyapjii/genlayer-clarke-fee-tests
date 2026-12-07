@@ -1,0 +1,22 @@
+{
+  "name": "genlayer-clarke-fee-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Live fee-policy tests for GenLayer Testnet Clarke (Phase 3 FeeManager)",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "make test",
+    "report": "python3 tools/report.py",
+    "live:submit": "node live/run_matrix.mjs submit",
+    "live:collect": "node live/run_matrix.mjs collect"
+  },
+  "dependencies": {
+    "ethers": "^6.17.0",
+    "genlayer-js": "^2.2.0",
+    "viem": "^2.58.10"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

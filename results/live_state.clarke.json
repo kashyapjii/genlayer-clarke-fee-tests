@@ -1,0 +1,52 @@
+{
+ "network": "clarke",
+ "txs": [
+  {
+   "id": "C00",
+   "case": "Clarke admission evidence (forced gas, deploy)",
+   "network": "clarke",
+   "txId": null,
+   "evmHash": "0xd0b46f88fdece04e5d7c18725a0c0e4867ea14ebc7759af389000a123827168c",
+   "error": "Transaction reverted: EVM tx 0xd0b46f88fdece04e5d7c18725a0c0e4867ea14ebc7759af389000a123827168c",
+   "decoded": {
+    "selector": "0x024e1a36",
+    "name": "TooFewValidatorsForAdmission",
+    "signature": "TooFewValidatorsForAdmission(uint256,uint256)",
+    "meaning": "Not enough active validators to admit a transaction",
+    "args": [
+     "0",
+     "5"
+    ]
+   },
+   "feeValue": "2000000000005176",
+   "balanceBefore": "1447769408849963768",
+   "balanceAfter": "1447767876459963768",
+   "l2Cost": "1532390000000",
+   "submittedAt": "2026-12-07T07:12:28.363Z"
+  }
+ ],
+ "policy": {
+  "enabled": true,
+  "genPerTimeUnit": "1",
+  "storageUnitPrice": "250000000",
+  "receiptGasPrice": "10000000",
+  "executionBudgetFloor": "2484080000000",
+  "timeUnitOverlayBps": "0"
+ },
+ "account": "0x48f97cbe0BB2b4Fb1709792127EDc9038ED583F2",
+ "consensus": "0xa44222E0beDaB12329557499ae6E555b1c9D02ee",
+ "feeManager": "0xd072dce2439d46C1F972810C6593D744c919b48a",
+ "epoch": {
+  "currentEpoch": "0",
+  "lastFinalizedEpoch": "0",
+  "activeValidatorsCount": "0",
+  "totalWeight": "0",
+  "inflationRaw": "0",
+  "epochMinDuration": "86400",
+  "nextEpochEstimate": "2026-12-10T13:05:24.000Z",
+  "validatorMinStake": "42000 GEN",
+  "validatorMinStakeRaw": "42000000000000000000000",
+  "delegatorMinStake": "42 GEN",
+  "delegatorMinStakeRaw": "42000000000000000000"
+ }
+}

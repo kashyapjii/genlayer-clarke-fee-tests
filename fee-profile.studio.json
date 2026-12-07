@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "network": "studionet",
+  "measuredAt": "2026-12-07T07:10:34.911Z",
+  "source": "clarke-fee-tests studio_matrix (genlayer-js estimateTransactionFeesForWrite observed usage)",
+  "deploy": {
+    "leaderTimeunitsAllocation": "125",
+    "validatorTimeunitsAllocation": "250",
+    "executionBudgetPerRound": "98315000000000",
+    "totalMessageFees": "0",
+    "rotationsPerRound": "1"
+  },
+  "methods": {
+    "set_small": {
+      "leaderTimeunitsAllocation": "125",
+      "validatorTimeunitsAllocation": "250",
+      "executionBudgetPerRound": "94623000000000",
+      "totalMessageFees": "0",
+      "rotationsPerRound": "1"
+    },
+    "set_blob": {
+      "leaderTimeunitsAllocation": "125",
+      "validatorTimeunitsAllocation": "250",
+      "executionBudgetPerRound": "94763400000000",
+      "totalMessageFees": "0",
+      "rotationsPerRound": "1"
+    },
+    "llm_word": {
+      "leaderTimeunitsAllocation": "125",
+      "validatorTimeunitsAllocation": "250",
+      "executionBudgetPerRound": "94675800000000",
+      "totalMessageFees": "0",
+      "rotationsPerRound": "1"
+    },
+    "web_len": {
+      "leaderTimeunitsAllocation": "125",
+      "validatorTimeunitsAllocation": "250",
+      "executionBudgetPerRound": "94656600000000",
+      "totalMessageFees": "0",
+      "rotationsPerRound": "1"
+    },
+    "fail": {
+      "leaderTimeunitsAllocation": "125",
+      "validatorTimeunitsAllocation": "250",
+      "executionBudgetPerRound": "78628000000000",
+      "totalMessageFees": "0",
+      "rotationsPerRound": "1"
+    },
+    "ping": {
+      "leaderTimeunitsAllocation": "125",
+      "validatorTimeunitsAllocation": "250",
+      "executionBudgetPerRound": "78628000000000",
+      "totalMessageFees": "0",
+      "rotationsPerRound": "1"
+    }
+  }
+}

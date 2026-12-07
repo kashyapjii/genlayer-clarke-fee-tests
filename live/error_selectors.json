@@ -1,0 +1,1110 @@
+{
+ "0x00583b33": {
+  "meaning": "Budget below minPrimary times (appealRounds+1) for on-acceptance",
+  "sig": "AllocationLifecycleBudgetInsufficient()"
+ },
+ "0x00d6a91b": {
+  "meaning": "Validator has already revealed",
+  "sig": "ValidatorAlreadyRevealed()"
+ },
+ "0x00ebaa7c": {
+  "meaning": "Transaction is currently under recomputation",
+  "sig": "TransactionInRecomputation()"
+ },
+ "0x01da1572": {
+  "meaning": "Pagination offset is invalid",
+  "sig": "InvalidOffset()"
+ },
+ "0x05684868": {
+  "meaning": "External message froze more value than allowed (txId, declaredValue, availableLimit)",
+  "sig": "ExternalMessageFreezeExceeded(bytes32,uint256,uint256)"
+ },
+ "0x067f34cf": {
+  "meaning": "Inflation-initialized guard tripped",
+  "sig": "InflationInitialized()"
+ },
+ "0x06de1175": {
+  "meaning": "Governance slash delay window has passed",
+  "sig": "SlashGovernanceDelayPassed()"
+ },
+ "0x0844056a": {
+  "meaning": "Tx is not at the head of the pending queue",
+  "sig": "TransactionNotAtPendingQueueHead()"
+ },
+ "0x098404de": {
+  "meaning": "Total weight is zero (test mock)",
+  "sig": "ZeroTotalWeight()"
+ },
+ "0x099d113d": {
+  "meaning": "Timestamp type is invalid",
+  "sig": "InvalidTimestampType()"
+ },
+ "0x0b294dc3": {
+  "meaning": "Validator stake is below the minimum",
+  "sig": "ValidatorBelowMinimumStake()"
+ },
+ "0x0c35bf69": {
+  "meaning": "Fees insufficient to fund a specific consensus round",
+  "sig": "InsufficientFeesForRound()"
+ },
+ "0x0edf5154": {
+  "meaning": "Slash percentage exceeds the cap",
+  "sig": "SlashPercentageTooHigh()"
+ },
+ "0x0f5cc9de": {
+  "meaning": "Vesting contract deployment failed",
+  "sig": "VestingDeploymentFailed()"
+ },
+ "0x11011294": {
+  "meaning": "msg.value is less than fees owed",
+  "sig": "InsufficientValue()"
+ },
+ "0x11515806": {
+  "meaning": "Queued operation expired past its window (target, selector, args, value, expiry)",
+  "sig": "GovernanceOperationExpired(address,bytes4,bytes,uint256,uint256)"
+ },
+ "0x1432a761": {
+  "meaning": "Operation requires fee settlement to complete first",
+  "sig": "FeeSettlementNotCompleted()"
+ },
+ "0x161fa299": {
+  "meaning": "Cannot exit with zero shares",
+  "sig": "DelegatorMayNotExitWithZeroShares()"
+ },
+ "0x16904932": {
+  "meaning": "GEN distribution percentages must sum to 100",
+  "sig": "TotalDistributionMustBe100()"
+ },
+ "0x173d238e": {
+  "meaning": "Commit hash is invalid",
+  "sig": "InvalidCommitHash()"
+ },
+ "0x1c177f6c": {
+  "meaning": "No valid validator was found",
+  "sig": "ValidValidatorNotFound()"
+ },
+ "0x1d3a409a": {
+  "meaning": "Transaction is not in a terminal state",
+  "sig": "TransactionNotTerminal()"
+ },
+ "0x1d41354d": {
+  "meaning": "Ghost contract is invalid",
+  "sig": "InvalidGhostContract()"
+ },
+ "0x1e3f968f": {
+  "meaning": "Caller is not consensus, idleness, or transactions module",
+  "sig": "NotConsensusOrIdlenessOrTransactions()"
+ },
+ "0x1ec0b2f7": {
+  "meaning": "Number of messages exceeds the allowed maximum",
+  "sig": "TooManyMessages()"
+ },
+ "0x1efae811": {
+  "meaning": "L2 transaction request failed",
+  "sig": "L2TransactionRequestFailed()"
+ },
+ "0x1f2a2005": {
+  "meaning": "Amount is zero",
+  "sig": "ZeroAmount()"
+ },
+ "0x1f90236d": {
+  "meaning": "Validator selection algorithm failed",
+  "sig": "ValidatorSelectionFailed()"
+ },
+ "0x217f3b2e": {
+  "meaning": "Amount to remove exceeds revoked stake (revoked, toRemove)",
+  "sig": "SlashRevokedToRemoveTooHigh(uint256,uint256)"
+ },
+ "0x2189e680": {
+  "meaning": "Timelock not yet elapsed (target, selector, args, value, eta)",
+  "sig": "GovernanceTimelockPending(address,bytes4,bytes,uint256,uint256)"
+ },
+ "0x21d83750": {
+  "meaning": "L2 message already invoked (replay guard)",
+  "sig": "L2MessageAlreadyInvoked()"
+ },
+ "0x21e1b5c9": {
+  "meaning": "L2 gas parameters are invalid",
+  "sig": "InvalidL2GasParams()"
+ },
+ "0x22a529c0": {
+  "meaning": "Tx execution hash is invalid",
+  "sig": "InvalidTxExecutionHash()"
+ },
+ "0x24a8ac13": {
+  "meaning": "Fee ETH transfer failed",
+  "sig": "FailedFeeTransfer()"
+ },
+ "0x260c9d62": {
+  "meaning": "Transaction payload is empty",
+  "sig": "EmptyTransaction()"
+ },
+ "0x261438ca": {
+  "meaning": "Beacon proxy not deployed yet",
+  "sig": "BeaconNotDeployed()"
+ },
+ "0x2ad3d44f": {
+  "meaning": "Caller is not the vesting revoker",
+  "sig": "NotRevoker()"
+ },
+ "0x2b4f0027": {
+  "meaning": "Configured appeal-rounds value is invalid",
+  "sig": "InvalidAppealRounds()"
+ },
+ "0x2e980407": {
+  "meaning": "Burn/inflation reduction factor is zero",
+  "sig": "ReductionFactorCannotBeZero()"
+ },
+ "0x305e533c": {
+  "meaning": "Provided budget is below the minimum required",
+  "sig": "BudgetTooLow()"
+ },
+ "0x31fb878f": {
+  "meaning": "Transaction not found",
+  "sig": "TransactionNotFound()"
+ },
+ "0x3246ac36": {
+  "meaning": "Vote has already been revealed",
+  "sig": "VoteAlreadyRevealed()"
+ },
+ "0x328bfb08": {
+  "meaning": "Allocation-tree node budgets do not sum consistently",
+  "sig": "AllocationTreeBudgetInconsistent()"
+ },
+ "0x3366263c": {
+  "meaning": "Epoch is already finalized",
+  "sig": "EpochAlreadyFinalized()"
+ },
+ "0x34bffaee": {
+  "meaning": "Finalized count exceeds issued count",
+  "sig": "FinalizedCountExceedsIssued()"
+ },
+ "0x3558c9da": {
+  "meaning": "Caller is not the round leader (leader, caller)",
+  "sig": "CallerNotLeader(address,address)"
+ },
+ "0x357bf18b": {
+  "meaning": "Pending-queue iteration cap reached",
+  "sig": "MaxNumOfIterationsInPendingQueueReached()"
+ },
+ "0x359b3ac0": {
+  "meaning": "A validator may not also be a delegator",
+  "sig": "ValidatorMayNotBeDelegator()"
+ },
+ "0x35ebdf50": {
+  "meaning": "A restricted-allocation tx illegally accepted message fees",
+  "sig": "AllocationRestrictedTxCannotAcceptMessageFees()"
+ },
+ "0x35f61689": {
+  "meaning": "Amount must be greater than zero",
+  "sig": "AmountMustBeGreaterThan0()"
+ },
+ "0x36bd0868": {
+  "meaning": "Ghost contract already has an NFT",
+  "sig": "GhostAlreadyHasNFT()"
+ },
+ "0x37814740": {
+  "meaning": "Slash percentage is invalid",
+  "sig": "InvalidSlashPercentage()"
+ },
+ "0x37c1c7d4": {
+  "meaning": "Tribunal appeal status invalid for this action",
+  "sig": "InvalidTribunalAppealStatus()"
+ },
+ "0x3825f587": {
+  "meaning": "Reward/transfer call failed",
+  "sig": "FailedTransferCall()"
+ },
+ "0x3838b192": {
+  "meaning": "Message count exceeds allocation (numOfMessages, maxAllocatedMessages)",
+  "sig": "MaxNumOfMessagesExceeded(uint256,uint256)"
+ },
+ "0x3c1f1f16": {
+  "meaning": "Inflation amount is invalid",
+  "sig": "InflationInvalidAmount()"
+ },
+ "0x3d40531f": {
+  "meaning": "Tx is not at the head of the undetermined queue",
+  "sig": "TransactionNotAtUndeterminedQueueHead()"
+ },
+ "0x3e714edf": {
+  "meaning": "Tx is not at the head of the accepted queue",
+  "sig": "TransactionNotAtAcceptedQueueHead()"
+ },
+ "0x3f32e1dd": {
+  "meaning": "Token/ETH transfer to a validator failed (validator)",
+  "sig": "FailedTransfer(address)"
+ },
+ "0x406a3bbb": {
+  "meaning": "Tx cannot be added to the pending queue",
+  "sig": "TransactionCanNotBeAddedToPendingQueue()"
+ },
+ "0x4088c61c": {
+  "meaning": "Caller does not own the NFT",
+  "sig": "NotNFTOwner()"
+ },
+ "0x4424217a": {
+  "meaning": "Idle-replacement index mismatch (validator, expected, provided)",
+  "sig": "InvalidIdleReplacementIndex(address,uint256,uint256)"
+ },
+ "0x44d4da44": {
+  "meaning": "Must fully exit when below minimum stake",
+  "sig": "DelegatorMustExitAllWhenBelowMinimum()"
+ },
+ "0x45be71b6": {
+  "meaning": "Validator is already in the selection tree",
+  "sig": "ValidatorAlreadyInTree()"
+ },
+ "0x4774d828": {
+  "meaning": "Inflation threshold config is invalid",
+  "sig": "InvalidInflationThresholds()"
+ },
+ "0x47820187": {
+  "meaning": "Caller is not the consensus contract",
+  "sig": "CallerNotConsensus()"
+ },
+ "0x47db53f3": {
+  "meaning": "Leader must carry subtree under HashCommitments but did not",
+  "sig": "AllocationSubtreeRequired()"
+ },
+ "0x48668d66": {
+  "meaning": "Allocation tree exceeds maximum depth",
+  "sig": "AllocationTreeTooDeep()"
+ },
+ "0x48a6b5ba": {
+  "meaning": "Delegator may back only one validator at a time",
+  "sig": "DelegatorMayNotJoinTwoValidatorsSimultaneously()"
+ },
+ "0x4d1fe80e": {
+  "meaning": "Recomputation targeted the wrong transaction",
+  "sig": "WrongRecomputationTransaction()"
+ },
+ "0x4d8d14c5": {
+  "meaning": "Ghost contract address is zero",
+  "sig": "GhostCannotBeZeroAddress()"
+ },
+ "0x4e23d035": {
+  "meaning": "Array index is out of bounds",
+  "sig": "IndexOutOfBounds()"
+ },
+ "0x4e4b3c38": {
+  "meaning": "An emitted message has no matching fee allocation",
+  "sig": "MessageNoMatchingAllocation()"
+ },
+ "0x5013bc2a": {
+  "meaning": "Number of issued messages is too high",
+  "sig": "NumOfMessagesIssuedTooHigh()"
+ },
+ "0x5090d6c6": {
+  "meaning": "Vesting tokens already unlocked",
+  "sig": "AlreadyUnlocked()"
+ },
+ "0x516257a3": {
+  "meaning": "Callable only by the transactions module",
+  "sig": "OnlyTransactions()"
+ },
+ "0x54055ab9": {
+  "meaning": "All validators have been consumed (test mock)",
+  "sig": "AllValidatorsConsumed()"
+ },
+ "0x5416eb98": {
+  "meaning": "No diamond facet implements this selector",
+  "sig": "FunctionNotFound(bytes4)"
+ },
+ "0x560ff900": {
+  "meaning": "Fees or transaction already settled",
+  "sig": "AlreadySettled()"
+ },
+ "0x57df8523": {
+  "meaning": "Execution gas consumption exceeded the tx budget (attempted, budget)",
+  "sig": "ExecutionBudgetExceeded(uint256,uint256)"
+ },
+ "0x584764ae": {
+  "meaning": "Leader result hash has already been set",
+  "sig": "LeaderResultHashAlreadySet()"
+ },
+ "0x58d77d2a": {
+  "meaning": "Not enough funds to pay inflation",
+  "sig": "InsufficientInflationFunds()"
+ },
+ "0x5acd21ba": {
+  "meaning": "Operator address already assigned to a validator",
+  "sig": "OperatorAlreadyAssigned()"
+ },
+ "0x5bd3cd8c": {
+  "meaning": "Failed to add tx to the undetermined queue",
+  "sig": "AddingTransactionToUndeterminedQueueFailed()"
+ },
+ "0x5ca1f1d8": {
+  "meaning": "message.onAcceptance differs from allocation.onAcceptance",
+  "sig": "MessageEmissionPhaseMismatch()"
+ },
+ "0x5cd83192": {
+  "meaning": "Caller is not the owner",
+  "sig": "CallerNotOwner()"
+ },
+ "0x5d67a037": {
+  "meaning": "Validators array length is invalid",
+  "sig": "InvalidValidatorsLength()"
+ },
+ "0x5f9ff6b2": {
+  "meaning": "Partial exit would drop stake below minimum",
+  "sig": "DelegatorExitWouldBeBelowMinimum()"
+ },
+ "0x609bbfa8": {
+  "meaning": "Referenced tribunal does not exist",
+  "sig": "TribunalNotFound()"
+ },
+ "0x632be5a1": {
+  "meaning": "A required fee field was zero (field index)",
+  "sig": "FeeValueMustBeNonZero(uint256)"
+ },
+ "0x644d871f": {
+  "meaning": "Caller is not the vesting beneficiary",
+  "sig": "NotBeneficiary()"
+ },
+ "0x646cf558": {
+  "meaning": "Fee or reward already claimed",
+  "sig": "AlreadyClaimed()"
+ },
+ "0x64c31e4b": {
+  "meaning": "Call to the NFT minter failed",
+  "sig": "NFTMinterCallFailed()"
+ },
+ "0x64d3ea58": {
+  "meaning": "Exit amount exceeds the delegator's shares",
+  "sig": "DelegatorExitExceedsShares()"
+ },
+ "0x6565b6bf": {
+  "meaning": "No appeal is currently active",
+  "sig": "AppealNotActive()"
+ },
+ "0x67b02b3b": {
+  "meaning": "Message fee parameters do not match allocation/commitment",
+  "sig": "MessageFeeParamsMismatch()"
+ },
+ "0x67d6a6b3": {
+  "meaning": "Allocation's budget is too low for the message",
+  "sig": "MessageAllocationBudgetInsufficient()"
+ },
+ "0x682a6e7c": {
+  "meaning": "Validator is invalid",
+  "sig": "InvalidValidator()"
+ },
+ "0x69842b0a": {
+  "meaning": "Tx cannot be added to the undetermined queue",
+  "sig": "TransactionCanNotBeAddedToUndeterminedQueue()"
+ },
+ "0x698f39ad": {
+  "meaning": "Queue head index exceeds tail (corruption guard)",
+  "sig": "QueueHeadExceedsTail()"
+ },
+ "0x6a10007b": {
+  "meaning": "Callable only by the GEN token contract",
+  "sig": "OnlyGEN()"
+ },
+ "0x6c4db06b": {
+  "meaning": "Callable only by transactions or tribunal",
+  "sig": "OnlyTransactionsOrTribunal()"
+ },
+ "0x6c6fe28a": {
+  "meaning": "Fee-management function callable only by consensus",
+  "sig": "OnlyConsensusCanCall()"
+ },
+ "0x6cb27c0f": {
+  "meaning": "Tribunal has already been finalized",
+  "sig": "TribunalAlreadyFinalized()"
+ },
+ "0x6e09c9eb": {
+  "meaning": "Validator wallet deployment failed",
+  "sig": "WalletDeploymentFailed()"
+ },
+ "0x6e271ebe": {
+  "meaning": "Validator has already voted",
+  "sig": "ValidatorAlreadyVoted()"
+ },
+ "0x6e32bb06": {
+  "meaning": "Vesting is not stopped but operation requires stopped state",
+  "sig": "VestingNotStopped()"
+ },
+ "0x6ecc8d59": {
+  "meaning": "The next appeal round is not currently scheduled/funded",
+  "sig": "AppealRoundNotPermitted()"
+ },
+ "0x70849322": {
+  "meaning": "Developer holds no reward NFT",
+  "sig": "DeveloperHasNoNFT()"
+ },
+ "0x70f64de5": {
+  "meaning": "Caller is not the consensus contract",
+  "sig": "NotConsensus()"
+ },
+ "0x719a0d39": {
+  "meaning": "Inflation for this period already received",
+  "sig": "InflationAlreadyReceived()"
+ },
+ "0x71d16bc6": {
+  "meaning": "Validator has already joined",
+  "sig": "ValidatorAlreadyJoined()"
+ },
+ "0x73f7ab1e": {
+  "meaning": "Vesting is not revoked but operation requires revoked state",
+  "sig": "NotRevoked()"
+ },
+ "0x756688fe": {
+  "meaning": "Nonce is invalid or out of order",
+  "sig": "InvalidNonce()"
+ },
+ "0x773c68a6": {
+  "meaning": "Epoch has unresolved tribunals blocking finalization (epoch)",
+  "sig": "PendingTribunals(uint256)"
+ },
+ "0x77ebef4d": {
+  "meaning": "Out-of-gas surfaced as a typed revert",
+  "sig": "OutOfGas()"
+ },
+ "0x786e0a99": {
+  "meaning": "Vesting contract lacks sufficient balance",
+  "sig": "InsufficientContractBalance()"
+ },
+ "0x7b9ea34f": {
+  "meaning": "Tx is not in the pending queue",
+  "sig": "TransactionNotInPendingQueue()"
+ },
+ "0x7bdaa2b4": {
+  "meaning": "Transaction has already been accepted",
+  "sig": "TransactionAlreadyAccepted()"
+ },
+ "0x7c214f04": {
+  "meaning": "Caller is not an operator",
+  "sig": "NotOperator()"
+ },
+ "0x7c946ed7": {
+  "meaning": "Value or parameter is zero",
+  "sig": "ZeroValue()"
+ },
+ "0x7cee0061": {
+  "meaning": "Phase timeout bounds are invalid",
+  "sig": "InvalidPhaseTimeoutBounds()"
+ },
+ "0x7d6b9724": {
+  "meaning": "Random seed has already been set",
+  "sig": "RandomSeedAlreadySet()"
+ },
+ "0x7d8f3b9e": {
+  "meaning": "Caller not authorized to request inflation",
+  "sig": "UnauthorizedInflationRequest()"
+ },
+ "0x7d8fa225": {
+  "meaning": "Inflation is not ready to be realized",
+  "sig": "InflationNotReadyToBeRealized()"
+ },
+ "0x7dc9c5e2": {
+  "meaning": "Failed to query L2 base gas cost",
+  "sig": "L2BaseGasCostQueryFailed()"
+ },
+ "0x7e3d1f98": {
+  "meaning": "Caller is not the messages module",
+  "sig": "CallerNotMessages()"
+ },
+ "0x7e3f46bd": {
+  "meaning": "Developer address is the zero address",
+  "sig": "DeveloperCannotBeZeroAddress()"
+ },
+ "0x7f295162": {
+  "meaning": "Declared message budget is below required",
+  "sig": "MessageDeclaredBudgetInsufficient()"
+ },
+ "0x7f2d8c3d": {
+  "meaning": "Vesting cliff unlock basis points invalid",
+  "sig": "InvalidCliffUnlockBps()"
+ },
+ "0x7fecd5b1": {
+  "meaning": "Fee allocation tree is structurally invalid",
+  "sig": "AllocationTreeMalformed()"
+ },
+ "0x811befe9": {
+  "meaning": "Callable only by the tribunal",
+  "sig": "OnlyTribunal()"
+ },
+ "0x82b42900": {
+  "meaning": "Generic unauthorized caller",
+  "sig": "Unauthorized()"
+ },
+ "0x82eacf35": {
+  "meaning": "recoverRecipient range is past the issued count",
+  "sig": "RecoverRangeBeyondIssued()"
+ },
+ "0x83c27a2d": {
+  "meaning": "maxValidators config cannot be zero",
+  "sig": "MaxValidatorsCannotBeZero()"
+ },
+ "0x83e02672": {
+  "meaning": "Governance target address has no code (target)",
+  "sig": "GovernanceTargetIsNotAContract(address)"
+ },
+ "0x85d35a02": {
+  "meaning": "An address cannot be both validator and delegator",
+  "sig": "ValidatorMustNotBeDelegator()"
+ },
+ "0x86515990": {
+  "meaning": "Reported per-message fees differ from expected",
+  "sig": "MessageFeesReportMismatch()"
+ },
+ "0x866b818f": {
+  "meaning": "Failed to remove tx from the pending queue",
+  "sig": "RemovingTransactionFromPendingQueueFailed()"
+ },
+ "0x878f6816": {
+  "meaning": "Caller is not the idleness module",
+  "sig": "NotIdleness()"
+ },
+ "0x8894ba94": {
+  "meaning": "Unfinished-transaction counter underflowed",
+  "sig": "UnfinishedTxCounterUnderflow()"
+ },
+ "0x890fec52": {
+  "meaning": "Caller is not the staking contract",
+  "sig": "NotStaking()"
+ },
+ "0x8b434eea": {
+  "meaning": "External message budget is invalid",
+  "sig": "ExternalBudgetInvalid()"
+ },
+ "0x8b6a4865": {
+  "meaning": "Withdrawal exceeds the vested amount",
+  "sig": "WithdrawExceedsVested()"
+ },
+ "0x8cf75707": {
+  "meaning": "Epoch is not finalized",
+  "sig": "EpochNotFinalized()"
+ },
+ "0x8d53e553": {
+  "meaning": "Total fees provided do not cover the operation",
+  "sig": "InsufficientFees()"
+ },
+ "0x8ee72f3f": {
+  "meaning": "Validator is not in the selection tree",
+  "sig": "ValidatorNotInTree()"
+ },
+ "0x8eed55d1": {
+  "meaning": "Vote type is invalid",
+  "sig": "InvalidVoteType()"
+ },
+ "0x8f1dbd6c": {
+  "meaning": "Caller is not the fee manager",
+  "sig": "OnlyFeeManager()"
+ },
+ "0x8ff7bbe1": {
+  "meaning": "Operation not found in the queue (target, selector, args, value)",
+  "sig": "GovernanceOperationNotFound(address,bytes4,bytes,uint256)"
+ },
+ "0x90173285": {
+  "meaning": "Manual unlock is not required here",
+  "sig": "ManualUnlockNotRequired()"
+ },
+ "0x905e7107": {
+  "meaning": "Vesting already revoked",
+  "sig": "AlreadyRevoked()"
+ },
+ "0x90b8ec18": {
+  "meaning": "Token or ETH transfer failed",
+  "sig": "TransferFailed()"
+ },
+ "0x90cb8b61": {
+  "meaning": "Transaction is neither accepted nor undetermined",
+  "sig": "TransactionNotAcceptedNorUndetermined()"
+ },
+ "0x90dce792": {
+  "meaning": "Operation is invalid at the current epoch",
+  "sig": "InvalidAtEpoch()"
+ },
+ "0x92c313ee": {
+  "meaning": "Leader reveal payload is invalid",
+  "sig": "InvalidRevealLeaderData()"
+ },
+ "0x93687c0b": {
+  "meaning": "Caller is not the vesting schedule creator",
+  "sig": "NotCreator()"
+ },
+ "0x93a19b27": {
+  "meaning": "An appeal round already exists",
+  "sig": "AppealRoundAlreadyExists()"
+ },
+ "0x93b7eb86": {
+  "meaning": "Previous epoch cannot be finalized yet",
+  "sig": "PreviousEpochNotFinalizable()"
+ },
+ "0x9414820d": {
+  "meaning": "Vesting schedule is not revocable",
+  "sig": "NotRevocable()"
+ },
+ "0x944516fc": {
+  "meaning": "Delegator stake is below the minimum",
+  "sig": "DelegatorBelowMinimumStake()"
+ },
+ "0x96191d45": {
+  "meaning": "Burning is not enabled or not applicable",
+  "sig": "NoBurning()"
+ },
+ "0x9659e275": {
+  "meaning": "Sum of message allocations does not equal declared budget",
+  "sig": "MessageAllocationsNotEqualBudget()"
+ },
+ "0x9a245636": {
+  "meaning": "Mock zkSync L2 bridge call failed (test)",
+  "sig": "MockZkSyncBridgeCallFailedToL2()"
+ },
+ "0x9b7fa1e5": {
+  "meaning": "No validators were found",
+  "sig": "NoValidatorsFound()"
+ },
+ "0x9c2af11f": {
+  "meaning": "No pending operator transfer to finalize",
+  "sig": "NoPendingOperator()"
+ },
+ "0x9c637db9": {
+  "meaning": "Requested count exceeds available validators",
+  "sig": "NumberOfValidatorsExceedsAvailable()"
+ },
+ "0x9c8d2cd2": {
+  "meaning": "Reward/transfer recipient is invalid",
+  "sig": "InvalidRecipient()"
+ },
+ "0x9ce3911d": {
+  "meaning": "Validator set is at capacity",
+  "sig": "MaxNumberOfValidatorsReached()"
+ },
+ "0x9ded3b15": {
+  "meaning": "Inflation already initialized",
+  "sig": "InflationAlreadyInitialized()"
+ },
+ "0x9e11b5e6": {
+  "meaning": "Vesting period duration is invalid",
+  "sig": "InvalidPeriodDuration()"
+ },
+ "0x9fa56a5b": {
+  "meaning": "No previous epoch exists (test mock)",
+  "sig": "NoPreviousEpoch()"
+ },
+ "0xa0b18673": {
+  "meaning": "Transaction has no sender",
+  "sig": "NoSenderForTransaction()"
+ },
+ "0xa0c98f30": {
+  "meaning": "NFT minter address is not configured",
+  "sig": "NFTMinterNotConfigured()"
+ },
+ "0xa1900dfe": {
+  "meaning": "Beacon proxy already deployed",
+  "sig": "BeaconAlreadyDeployed()"
+ },
+ "0xa24a13a6": {
+  "meaning": "Two input arrays have different lengths",
+  "sig": "ArrayLengthMismatch()"
+ },
+ "0xa2fc7bbd": {
+  "meaning": "Ban period parameter is invalid",
+  "sig": "InvalidBanPeriod()"
+ },
+ "0xa54ce0b6": {
+  "meaning": "On-acceptance semantics not supported for external messages",
+  "sig": "ExternalOnAcceptanceNotSupported()"
+ },
+ "0xa5a4297b": {
+  "meaning": "Caller is not the appeals contract",
+  "sig": "NotAppealsContract()"
+ },
+ "0xa6ce15f6": {
+  "meaning": "Validator exists but is not active this epoch",
+  "sig": "ValidatorNotActive()"
+ },
+ "0xa70732ee": {
+  "meaning": "Rollup/L1 gas budget is below the enforced floor",
+  "sig": "RollupBudgetBelowFloor()"
+ },
+ "0xa74b28d1": {
+  "meaning": "Developer already holds a reward NFT",
+  "sig": "DeveloperAlreadyHasNFT()"
+ },
+ "0xa82180be": {
+  "meaning": "Caller is not consensus or idleness module",
+  "sig": "NotConsensusOrIdleness()"
+ },
+ "0xa9146eeb": {
+  "meaning": "Version mismatch",
+  "sig": "InvalidVersion()"
+ },
+ "0xa9f9ed6c": {
+  "meaning": "Inflation trigger limited to at most ten epochs ahead",
+  "sig": "CanOnlyTriggerInflationMaxTenEpochsInFuture()"
+ },
+ "0xaac1169b": {
+  "meaning": "Burn transfer failed",
+  "sig": "BurnTransferFailed()"
+ },
+ "0xabc07e66": {
+  "meaning": "Reveal finalization window is not open",
+  "sig": "FinalizationWindowForRevealingNotOpened()"
+ },
+ "0xaceab4a1": {
+  "meaning": "CREATE2 deployment-with-salt is invalid",
+  "sig": "InvalidDeploymentWithSalt()"
+ },
+ "0xacf9028d": {
+  "meaning": "GEN initial mint already executed",
+  "sig": "InitialMintAlreadyCalled()"
+ },
+ "0xae49b478": {
+  "meaning": "Caller is not the transactions module",
+  "sig": "CallerNotTransactions()"
+ },
+ "0xae575a88": {
+  "meaning": "Not enough validators available (test mock)",
+  "sig": "NotEnoughValidators()"
+ },
+ "0xaf188845": {
+  "meaning": "Incentive percentage exceeds the allowed cap",
+  "sig": "IncentivePercentageTooHigh()"
+ },
+ "0xafd5d0b0": {
+  "meaning": "Percentage value is out of the allowed range (value)",
+  "sig": "PercentageOutOfRange(uint256)"
+ },
+ "0xb1d0b181": {
+  "meaning": "GEN distribution accounts array is empty",
+  "sig": "AccountsArrayEmpty()"
+ },
+ "0xb2c9bc63": {
+  "meaning": "Outer tx lacks gas to forward per-child floor under EIP-150 (floor, required, available, recipient)",
+  "sig": "InsufficientGasForInternalMessageCreation(uint256,uint256,uint256,address)"
+ },
+ "0xb39cdfbe": {
+  "meaning": "The transaction/state cannot be appealed",
+  "sig": "CanNotAppeal()"
+ },
+ "0xb4132db3": {
+  "meaning": "A current fee-unit price exceeds the caller's ceiling (`globalPrice`, `userMax`)",
+  "sig": "MaxPriceExceeded(uint256,uint256)"
+ },
+ "0xb44cda7b": {
+  "meaning": "Appeal bond is below the required amount",
+  "sig": "AppealBondTooLow()"
+ },
+ "0xb467acd8": {
+  "meaning": "All validators have committed (none left)",
+  "sig": "AllValidatorsCommitted()"
+ },
+ "0xb56aa94e": {
+  "meaning": "Caller is not the activator",
+  "sig": "CallerNotActivator()"
+ },
+ "0xb5e5b936": {
+  "meaning": "Not enough active validators for the request (numValidators, availableValidators)",
+  "sig": "InsufficientActiveValidators(uint256,uint256)"
+ },
+ "0xb84a1afb": {
+  "meaning": "Funding amount does not match expected",
+  "sig": "FundingMismatch()"
+ },
+ "0xb94e4c42": {
+  "meaning": "Appeal not permitted in the current state",
+  "sig": "AppealNotAllowed()"
+ },
+ "0xb9a8ce44": {
+  "meaning": "NFT reward epoch-count to claim is invalid",
+  "sig": "InvalidNumberOfEpochsToClaim()"
+ },
+ "0xb9ceb484": {
+  "meaning": "Validator wallet already deployed",
+  "sig": "ValidatorWalletAlreadyDeployed()"
+ },
+ "0xba5cb6d8": {
+  "meaning": "Delegation requires non-zero value",
+  "sig": "DelegatorMayNotJoinWithZeroValue()"
+ },
+ "0xbb598087": {
+  "meaning": "Two sibling allocations share (messageType, recipient, callKey)",
+  "sig": "AllocationDuplicateKey()"
+ },
+ "0xbc03c4b4": {
+  "meaning": "Reveal payload is invalid",
+  "sig": "InvalidRevealData()"
+ },
+ "0xbd5ac82f": {
+  "meaning": "Call to the Deepthought contract failed",
+  "sig": "DeepthoughtCallFailed()"
+ },
+ "0xbe77b500": {
+  "meaning": "Expected fee-allocation commitment is not present",
+  "sig": "AllocationCommitmentMissing()"
+ },
+ "0xbf35c24e": {
+  "meaning": "External message gas limit or price is zero",
+  "sig": "ExternalGasLimitOrPriceZero()"
+ },
+ "0xc183bcef": {
+  "meaning": "Caller is not authorized for this action",
+  "sig": "CallerNotAuthorized()"
+ },
+ "0xc1ba7c94": {
+  "meaning": "Target is not a GenVM (ghost) contract",
+  "sig": "NonGenVMContract()"
+ },
+ "0xc35cc440": {
+  "meaning": "Generic idleness-module error",
+  "sig": "IdlenessError()"
+ },
+ "0xc4afd8fa": {
+  "meaning": "Transaction is still valid (cannot treat as expired)",
+  "sig": "TransactionStillValid()"
+ },
+ "0xc4be27c5": {
+  "meaning": "Validator count is invalid",
+  "sig": "InvalidNumOfValidators()"
+ },
+ "0xc4e41c46": {
+  "meaning": "No validators are available (test mock)",
+  "sig": "NoValidatorsAvailable()"
+ },
+ "0xc59a6168": {
+  "meaning": "Appeal bond value is invalid",
+  "sig": "InvalidAppealBond()"
+ },
+ "0xc5d83cde": {
+  "meaning": "Generic numeric-validation failure (number)",
+  "sig": "InvalidNumber(uint256)"
+ },
+ "0xc7eef27f": {
+  "meaning": "Operation is already queued/pending (target, selector, args, value)",
+  "sig": "GovernanceOperationPending(address,bytes4,bytes,uint256)"
+ },
+ "0xcbf18bce": {
+  "meaning": "Committed-validators set is invalid",
+  "sig": "InvalidCommittedValidators()"
+ },
+ "0xcdcfa366": {
+  "meaning": "Tx cannot be added to the accepted queue",
+  "sig": "TransactionCanNotBeAddedToAcceptedQueue()"
+ },
+ "0xced05c45": {
+  "meaning": "Cross-layer inflation request failed",
+  "sig": "InflationRequestFailed()"
+ },
+ "0xcf1c5b9c": {
+  "meaning": "Vote has already been committed",
+  "sig": "VoteAlreadyCommitted()"
+ },
+ "0xd0b5c3bb": {
+  "meaning": "Validators are temporarily unavailable",
+  "sig": "ValidatorsUnavailable()"
+ },
+ "0xd1132ebc": {
+  "meaning": "Configured timelock delay is invalid",
+  "sig": "GovernanceInvalidDelay()"
+ },
+ "0xd1402d7e": {
+  "meaning": "recoverRecipient range is invalid",
+  "sig": "RecoverRangeInvalid()"
+ },
+ "0xd1ba0787": {
+  "meaning": "Processing block is invalid",
+  "sig": "InvalidProcessingBlock()"
+ },
+ "0xd25ef26f": {
+  "meaning": "Validator join requires non-zero stake",
+  "sig": "ValidatorMayNotJoinWithZeroValue()"
+ },
+ "0xd48a82a3": {
+  "meaning": "Recipient's pending message queue is full (recipient, max)",
+  "sig": "PendingQueueFull(address,uint256)"
+ },
+ "0xd5dd0c66": {
+  "meaning": "Vote value is invalid",
+  "sig": "InvalidVote()"
+ },
+ "0xd67553bd": {
+  "meaning": "Internal message consumed more than its budget (attempted, budget)",
+  "sig": "MessageBudgetExceeded(uint256,uint256)"
+ },
+ "0xd731022d": {
+  "meaning": "Vesting is already stopped",
+  "sig": "VestingAlreadyStopped()"
+ },
+ "0xd807afce": {
+  "meaning": "Callable only by the staking contract",
+  "sig": "OnlyStakingContract()"
+ },
+ "0xd9be37ca": {
+  "meaning": "Transaction is not eligible for finalization",
+  "sig": "TransactionCanNotBeFinalized()"
+ },
+ "0xdb0c8dfe": {
+  "meaning": "Phase timeout is outside allowed bounds (value, minBound, maxBound)",
+  "sig": "PhaseTimeoutOutOfBounds(uint256,uint256,uint256)"
+ },
+ "0xdcc541d1": {
+  "meaning": "Caller not authorized to claim delegator rewards",
+  "sig": "UnauthorizedDelegatorClaim()"
+ },
+ "0xdda17044": {
+  "meaning": "Provided subtree hash differs from committed hash",
+  "sig": "AllocationSubtreeHashMismatch()"
+ },
+ "0xddb5de5e": {
+  "meaning": "Sender is invalid",
+  "sig": "InvalidSender()"
+ },
+ "0xde4e791a": {
+  "meaning": "Operator transfer timelock not yet elapsed",
+  "sig": "OperatorTransferNotReady()"
+ },
+ "0xdf6b47b0": {
+  "meaning": "Developer has no claimable rewards",
+  "sig": "DeveloperHasNoRewards()"
+ },
+ "0xdfaaa5b2": {
+  "meaning": "Inflation trigger is too far in the future",
+  "sig": "CanOnlyTriggerInflationMaxEpochsInFuture()"
+ },
+ "0xe0bf2581": {
+  "meaning": "No leader rotations remaining",
+  "sig": "NoRotationsLeft()"
+ },
+ "0xe1b3b3b7": {
+  "meaning": "Finalization is not allowed at this time",
+  "sig": "FinalizationNotAllowed()"
+ },
+ "0xe43351e0": {
+  "meaning": "Unknown GEN cross-layer action code",
+  "sig": "UnknownGenAction()"
+ },
+ "0xe4e81f79": {
+  "meaning": "Transaction is not finalized",
+  "sig": "TransactionNotFinalized()"
+ },
+ "0xe51315d2": {
+  "meaning": "No such validator",
+  "sig": "ValidatorDoesNotExist()"
+ },
+ "0xe5b7db2e": {
+  "meaning": "Pagination page size is invalid",
+  "sig": "InvalidPageSize()"
+ },
+ "0xe6533a27": {
+  "meaning": "Caller is not consensus or transactions module",
+  "sig": "NotConsensusOrTransactions()"
+ },
+ "0xe6c4247b": {
+  "meaning": "Address parameter is invalid or zero",
+  "sig": "InvalidAddress()"
+ },
+ "0xe7075d2a": {
+  "meaning": "A vesting schedule already exists for the target",
+  "sig": "VestingAlreadyExists()"
+ },
+ "0xe7295fed": {
+  "meaning": "Conditions to advance the epoch are not met",
+  "sig": "EpochAdvanceNotReady()"
+ },
+ "0xeac0d389": {
+  "meaning": "A named address is the zero address (key)",
+  "sig": "ZeroAddress(string)"
+ },
+ "0xeae94a56": {
+  "meaning": "All validators for this round already consumed",
+  "sig": "ValidatorsConsumed()"
+ },
+ "0xeb32d3bf": {
+  "meaning": "Operator address is invalid or zero",
+  "sig": "InvalidOperatorAddress()"
+ },
+ "0xebab1869": {
+  "meaning": "Bond custody balance is insufficient",
+  "sig": "InsufficientBondCustody()"
+ },
+ "0xec766557": {
+  "meaning": "Epoch has not finished yet",
+  "sig": "EpochNotFinished()"
+ },
+ "0xede1b7ce": {
+  "meaning": "No idle validator is available",
+  "sig": "NoIdleValidator()"
+ },
+ "0xf082b82d": {
+  "meaning": "Unfinished transactions block the operation",
+  "sig": "UnfinishedTransactions()"
+ },
+ "0xf2be30fb": {
+  "meaning": "Caller is not the governance contract",
+  "sig": "CallerNotGovernance()"
+ },
+ "0xf2c0764c": {
+  "meaning": "Callable only by the idleness module",
+  "sig": "OnlyIdleness()"
+ },
+ "0xf498db0c": {
+  "meaning": "msg.value insufficient for the operation (provided, required)",
+  "sig": "GovernanceInsufficientValue(uint256,uint256)"
+ },
+ "0xf5963b64": {
+  "meaning": "External message gas limit below minimum",
+  "sig": "ExternalGasLimitBelowMinimum()"
+ },
+ "0xf5963d65": {
+  "meaning": "Caller is not the original tx sender",
+  "sig": "CallerNotSender()"
+ },
+ "0xf79991cb": {
+  "meaning": "Sum of message fees is zero when it must be positive",
+  "sig": "MessageFeesTotalMustBeNonZero()"
+ },
+ "0xf8062102": {
+  "meaning": "Tx status is invalid for this operation",
+  "sig": "InvalidTransactionStatus()"
+ },
+ "0xf80a4845": {
+  "meaning": "Batch size exceeds the allowed maximum (provided, maximum)",
+  "sig": "BatchSizeExceeded(uint256,uint256)"
+ },
+ "0xf8961aee": {
+  "meaning": "Validator has already committed",
+  "sig": "ValidatorAlreadyCommitted()"
+ },
+ "0xf8beed7d": {
+  "meaning": "Caller is not GenConsensus",
+  "sig": "CallerNotGenConsensus()"
+ },
+ "0xfb093898": {
+  "meaning": "No pending refund to process",
+  "sig": "NoPendingRefund()"
+ },
+ "0xfb7f2a7f": {
+  "meaning": "Withdrawal exceeds the staked amount",
+  "sig": "ValidatorWithdrawalExceedsStake()"
+ },
+ "0xfcde63e9": {
+  "meaning": "Callable only by idleness or tribunal",
+  "sig": "OnlyIdlenessOrTribunal()"
+ },
+ "0xfd0ae327": {
+  "meaning": "L2 message proof verification failed",
+  "sig": "L2MessageProvenFailed()"
+ },
+ "0xfd9abcdc": {
+  "meaning": "Caller is not GenConsensus",
+  "sig": "NotGenConsensus()"
+ },
+ "0xfddb7740": {
+  "meaning": "Exit amount exceeds the validator's shares",
+  "sig": "ValidatorExitExceedsShares()"
+ },
+ "0xffb117c5": {
+  "meaning": "Validator deposit requires non-zero value",
+  "sig": "ValidatorMayNotDepositZeroValue()"
+ },
+ "0xffc673e8": {
+  "meaning": "Validator has not joined",
+  "sig": "ValidatorNotJoined()"
+ }
+}

@@ -1,0 +1,931 @@
+{
+ "network": "bradbury-phase3",
+ "txs": [
+  {
+   "id": "D01",
+   "case": "deploy FeeProbe (low preset)",
+   "method": "deploy",
+   "txId": "0x3b129724e20588384f6d8915012588f2e2acfc32351b603e6cbe5a87887fb11e",
+   "feeValue": "2000000000005176",
+   "quotedFeeValue": "2000000000005176",
+   "distribution": {
+    "leaderTimeunitsAllocation": "100",
+    "validatorTimeunitsAllocation": "200",
+    "appealRounds": "0",
+    "executionBudgetPerRound": "1000000000000000",
+    "executionConsumed": "0",
+    "totalMessageFees": "0",
+    "rotations": [
+     "1"
+    ],
+    "maxPriceGenPerTimeUnit": "2",
+    "storageFeeMaxGasPrice": "300000000",
+    "receiptFeeMaxGasPrice": "12000000"
+   },
+   "balanceBefore": "1447767876459963768",
+   "balanceAfterSubmit": "1445722195759958592",
+   "evmHash": "0x1d7a05720504be3a082be891084069a239d8b7c9a388f71b490635decb7e3092",
+   "block": 866350,
+   "l2GasUsed": "4568070",
+   "l2GasCost": "45680700000000",
+   "submittedAt": "2026-12-07T07:12:57.641Z",
+   "status": "ACCEPTED",
+   "result": "FINISHED_WITH_RETURN",
+   "consensus": "MAJORITY_AGREE",
+   "rounds": "0",
+   "resolutionAction": "NoOp",
+   "appealQuote": {
+    "decisionId": "1",
+    "bond": "1400",
+    "funding": "2000000000014923",
+    "appealDeadline": "1796629390",
+    "quotedAt": 1796628127
+   }
+  },
+  {
+   "id": "W01",
+   "group": "category",
+   "case": "cheapest write: receipt + one small storage slot",
+   "method": "set_small",
+   "args": [
+    "hello"
+   ],
+   "preset": "low",
+   "expect": "FINISHED_WITH_RETURN",
+   "txId": "0x5eb181cbea500f76eda767b65cfabd97fded55b104acccd3c9f644301552f70c",
+   "feeValue": "2000000000005176",
+   "quotedFeeValue": "2000000000005176",
+   "distribution": {
+    "leaderTimeunitsAllocation": "100",
+    "validatorTimeunitsAllocation": "200",
+    "appealRounds": "0",
+    "executionBudgetPerRound": "1000000000000000",
+    "executionConsumed": "0",
+    "totalMessageFees": "0",
+    "rotations": [
+     "1"
+    ],
+    "maxPriceGenPerTimeUnit": "2",
+    "storageFeeMaxGasPrice": "300000000",
+    "receiptFeeMaxGasPrice": "12000000"
+   },
+   "messageAllocations": null,
+   "validUntil": null,
+   "balanceBefore": "1445722195759958592",
+   "balanceAfterSubmit": "1443701689639953416",
+   "submittedAt": "2026-12-07T07:13:00.205Z",
+   "evmHash": "0x0585547098a68d4aefd0952525ea669bcd6f329211781de60e6cbd1a96bbd6c1",
+   "block": 866354,
+   "l2GasUsed": "2050612",
+   "l2GasCost": "20506120000000",
+   "status": "ACCEPTED",
+   "result": "FINISHED_WITH_RETURN",
+   "consensus": "MAJORITY_AGREE",
+   "rounds": "1",
+   "resolutionAction": "NoOp",
+   "appeal": {
+    "charge": "2000000000016323",
+    "appealPrefundedRounds": "0",
+    "evmHash": "0xa52d7be28ef8ff02fefd74e7aa91540f1ecc1069021d3c02909232f9233b92dd",
+    "l2Gas": "24700890000000",
+    "balanceDelta": "-2024700890016323",
+    "result": "0x5eb181cbea500f76eda767b65cfabd97fded55b104acccd3c9f644301552f70c",
+    "error": null,
+    "at": "2026-12-07T07:18:11.766Z"
+   },
+   "appealQuote": {
+    "decisionId": "2",
+    "bond": "2200",
+    "funding": "2000000000017064",
+    "appealDeadline": "1796629413",
+    "quotedAt": 1796628129
+   }
+  },
+  {
+   "id": "W02",
+   "group": "category",
+   "case": "1 KB storage write",
+   "method": "set_blob",
+   "args": [
+    1000
+   ],
+   "preset": "low",
+   "expect": "FINISHED_WITH_RETURN",
+   "txId": "0x38cd339426b3e49a2858d1d0e1b9efb3f2925f3aae31d19364feb056f00c4f3f",
+   "feeValue": "2000000000005176",
+   "quotedFeeValue": "2000000000005176",
+   "distribution": {
+    "leaderTimeunitsAllocation": "100",
+    "validatorTimeunitsAllocation": "200",
+    "appealRounds": "0",
+    "executionBudgetPerRound": "1000000000000000",
+    "executionConsumed": "0",
+    "totalMessageFees": "0",
+    "rotations": [
+     "1"
+    ],
+    "maxPriceGenPerTimeUnit": "2",
+    "storageFeeMaxGasPrice": "300000000",
+    "receiptFeeMaxGasPrice": "12000000"
+   },
+   "messageAllocations": null,
+   "validUntil": null,
+   "balanceBefore": "1443701689639953416",
+   "balanceAfterSubmit": "1441681184119948240",
+   "submittedAt": "2026-12-07T07:13:03.251Z",
+   "evmHash": "0x63844e5df64fde7cc40e2b9a92600af85f4f14e602962acab970ce3cbab2d2dd",
+   "block": 866358,
+   "l2GasUsed": "2050552",
+   "l2GasCost": "20505520000000",
+   "status": "ACCEPTED",
+   "result": "FINISHED_WITH_RETURN",
+   "consensus": "MAJORITY_AGREE",
+   "rounds": "0",
+   "resolutionAction": "NoOp",
+   "appealQuote": {
+    "decisionId": "1",
+    "bond": "1400",
+    "funding": "2000000000014923",
+    "appealDeadline": "1796629418",
+    "quotedAt": 1796628131
+   }
+  },
+  {
+   "id": "W03",
+   "group": "category",
+   "case": "15 KB storage write: storage should scale with bytes",
+   "method": "set_blob",
+   "args": [
+    15000
+   ],
+   "preset": "low",
+   "expect": "FINISHED_WITH_RETURN",
+   "txId": "0xae5f01b87fe5637eecddb5e94e7a19e0f22edeb304221e18b1ca1135940e9818",
+   "feeValue": "2000000000005176",
+   "quotedFeeValue": "2000000000005176",
+   "distribution": {
+    "leaderTimeunitsAllocation": "100",
+    "validatorTimeunitsAllocation": "200",
+    "appealRounds": "0",
+    "executionBudgetPerRound": "1000000000000000",
+    "executionConsumed": "0",
+    "totalMessageFees": "0",
+    "rotations": [
+     "1"
+    ],
+    "maxPriceGenPerTimeUnit": "2",
+    "storageFeeMaxGasPrice": "300000000",
+    "receiptFeeMaxGasPrice": "12000000"
+   },
+   "messageAllocations": null,
+   "validUntil": null,
+   "balanceBefore": "1441681184119948240",
+   "balanceAfterSubmit": "1439660678479943064",
+   "submittedAt": "2026-12-07T07:13:06.302Z",
+   "evmHash": "0x3f8e6ecd07c282d1843326dd3c48f5314a50e7dc19d162dac6c60e748cfd319f",
+   "block": 866360,
+   "l2GasUsed": "2050564",
+   "l2GasCost": "20505640000000",
+   "status": "ACCEPTED",
+   "result": "FINISHED_WITH_RETURN",
+   "consensus": "MAJORITY_AGREE",
+   "rounds": "0",
+   "resolutionAction": "NoOp",
+   "appealQuote": {
+    "decisionId": "1",
+    "bond": "1400",
+    "funding": "2000000000014923",
+    "appealDeadline": "1796629437",
+    "quotedAt": 1796628134
+   }
+  },
+  {
+   "id": "W04",
+   "group": "category",
+   "case": "one LLM call under strict_eq (nondeterministic work)",
+   "method": "llm_word",
+   "args": [],
+   "preset": "low",
+   "expect": "FINISHED_WITH_RETURN",
+   "txId": "0xdbb1f53a61dbeb9169d25f6bcc1ba90505ca66bed57fc0c57ee13bfe6adef94c",
+   "feeValue": "2000000000005176",
+   "quotedFeeValue": "2000000000005176",
+   "distribution": {
+    "leaderTimeunitsAllocation": "100",
+    "validatorTimeunitsAllocation": "200",
+    "appealRounds": "0",
+    "executionBudgetPerRound": "1000000000000000",
+    "executionConsumed": "0",
+    "totalMessageFees": "0",
+    "rotations": [
+     "1"
+    ],
+    "maxPriceGenPerTimeUnit": "2",
+    "storageFeeMaxGasPrice": "300000000",
+    "receiptFeeMaxGasPrice": "12000000"
+   },
+   "messageAllocations": null,
+   "validUntil": null,
+   "balanceBefore": "1439660678479943064",
+   "balanceAfterSubmit": "1437640173729937888",
+   "submittedAt": "2026-12-07T07:13:15.729Z",
+   "evmHash": "0x1084618b54ac3f296728310d836270c046e3fd73d4fd4cc816df5a4320365bbe",
+   "block": 866370,
+   "l2GasUsed": "2050475",
+   "l2GasCost": "20504750000000",
+   "status": "ACCEPTED",
+   "result": "FINISHED_WITH_RETURN",
+   "consensus": "MAJORITY_AGREE",
+   "rounds": "0",
+   "resolutionAction": "NoOp",
+   "appealQuote": {
+    "decisionId": "1",
+    "bond": "1400",
+    "funding": "2000000000014923",
+    "appealDeadline": "1796629463",
+    "quotedAt": 1796628136
+   }
+  },
+  {
+   "id": "W05",
+   "group": "category",
+   "case": "one web render under strict_eq (nondeterministic work)",
+   "method": "web_len",
+   "args": [
+    "https://example.com"
+   ],
+   "preset": "low",
+   "expect": "FINISHED_WITH_RETURN",
+   "txId": "0xf1944e03daf5b80df0100580868c2e4f15e298eb44aba687775f99f826600de5",
+   "feeValue": "2000000000005176",
+   "quotedFeeValue": "2000000000005176",
+   "distribution": {
+    "leaderTimeunitsAllocation": "100",
+    "validatorTimeunitsAllocation": "200",
+    "appealRounds": "0",
+    "executionBudgetPerRound": "1000000000000000",
+    "executionConsumed": "0",
+    "totalMessageFees": "0",
+    "rotations": [
+     "1"
+    ],
+    "maxPriceGenPerTimeUnit": "2",
+    "storageFeeMaxGasPrice": "300000000",
+    "receiptFeeMaxGasPrice": "12000000"
+   },
+   "messageAllocations": null,
+   "validUntil": null,
+   "balanceBefore": "1437640173729937888",
+   "balanceAfterSubmit": "1435619210709932712",
+   "submittedAt": "2026-12-07T07:13:18.792Z",
+   "evmHash": "0x66e7d1afcd5e4722f7c0f4061cdf70d012845ba5ed49113d16c644f6064583d3",
+   "block": 866372,
+   "l2GasUsed": "2096302",
+   "l2GasCost": "20963020000000",
+   "status": "ACCEPTED",
+   "result": "FINISHED_WITH_RETURN",
+   "consensus": "MAJORITY_AGREE",
+   "rounds": "0",
+   "resolutionAction": "NoOp",
+   "appealQuote": {
+    "decisionId": "1",
+    "bond": "1400",
+    "funding": "2000000000014923",
+    "appealDeadline": "1796629480",
+    "quotedAt": 1796628138
+   }
+  },
+  {
+   "id": "W06",
+   "group": "category",
+   "case": "contract UserError: consensus fees still consumed",
+   "method": "fail",
+   "args": [],
+   "preset": "low",
+   "expect": "FINISHED_WITH_ERROR",
+   "txId": "0x9ac9d56321b69e9dac6d68a1a9435a7901cf81794f1504172df3a286a9753274",
+   "feeValue": "2000000000005176",
+   "quotedFeeValue": "2000000000005176",
+   "distribution": {
+    "leaderTimeunitsAllocation": "100",
+    "validatorTimeunitsAllocation": "200",
+    "appealRounds": "0",
+    "executionBudgetPerRound": "1000000000000000",
+    "executionConsumed": "0",
+    "totalMessageFees": "0",
+    "rotations": [
+     "1"
+    ],
+    "maxPriceGenPerTimeUnit": "2",
+    "storageFeeMaxGasPrice": "300000000",
+    "receiptFeeMaxGasPrice": "12000000"
+   },
+   "messageAllocations": null,
+   "validUntil": null,
+   "balanceBefore": "1435619210709932712",
+   "balanceAfterSubmit": "1433598706439927536",
+   "submittedAt": "2026-12-07T07:13:22.962Z",
+   "evmHash": "0x241027c752f1ce4d0d10ca21502df5962938a427659240b8f1a81abcee27c91f",
+   "block": 866379,
+   "l2GasUsed": "2050427",
+   "l2GasCost": "20504270000000",
+   "status": "ACCEPTED",
+   "result": "FINISHED_WITH_ERROR",
+   "consensus": "MAJORITY_AGREE",
+   "rounds": "0",
+   "resolutionAction": "NoOp",
+   "appealQuote": {
+    "decisionId": "1",
+    "bond": "1400",
+    "funding": "2000000000014923",
+    "appealDeadline": "1796629490",
+    "quotedAt": 1796628140
+   }
+  },
+  {
+   "id": "W07",
+   "group": "messages",
+   "case": "emits one internal on-acceptance message, message budget funded",
+   "method": "ping",
+   "args": [
+    "0x3686d82081a0398196822CA2149D0569110001ad"
+   ],
+   "preset": "low",
+   "expect": "FINISHED_WITH_RETURN",
+   "txId": "0xb98c30bdc22f5fa6fd5d9486ab22a70063d8b57dd4ba13a5d1512319d2521790",
+   "feeValue": "4000200000010352",
+   "quotedFeeValue": "4000200000010352",
+   "distribution": {
+    "leaderTimeunitsAllocation": "100",
+    "validatorTimeunitsAllocation": "200",
+    "appealRounds": "0",
+    "executionBudgetPerRound": "1000100000000000",
+    "executionConsumed": "0",
+    "totalMessageFees": "2000000000005176",
+    "rotations": [
+     "1"
+    ],
+    "maxPriceGenPerTimeUnit": "2",
+    "storageFeeMaxGasPrice": "300000000",
+    "receiptFeeMaxGasPrice": "12000000"
+   },
+   "messageAllocations": [
+    {
+     "messageType": 1,
+     "onAcceptance": true,
+     "recipient": "0x3686d82081a0398196822CA2149D0569110001ad",
+     "callKey": "0x6f6e5f70696e6700000000000000000000000000000000000000000000000000",
+     "budget": "2000000000005176",
+     "feeParams": "0x0000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000006400000000000000000000000000000000000000000000000000000000000000c8000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000038d7ea4c68000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000011e1a3000000000000000000000000000000000000000000000000000000000000b71b0000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000001"
+    }
+   ],
+   "validUntil": null,
+   "balanceBefore": "1433598706439927536",
+   "balanceAfterSubmit": "1429568073239917184",
+   "submittedAt": "2026-12-07T07:13:28.357Z",
+   "evmHash": "0x1215b5eea9310058d70f62d18d36719643fdd176820a9b4cfa3d197480284f47",
+   "block": 866383,
+   "l2GasUsed": "3043320",
+   "l2GasCost": "30433200000000",
+   "status": "ACCEPTED",
+   "result": "FINISHED_WITH_ERROR",
+   "consensus": "MAJORITY_AGREE",
+   "rounds": "0",
+   "resolutionAction": "NoOp",
+   "appealQuote": {
+    "decisionId": "1",
+    "bond": "1400",
+    "funding": "2000200000014923",
+    "appealDeadline": "1796629514",
+    "quotedAt": 1796628142
+   }
+  },
+  {
+   "id": "W08",
+   "group": "messages",
+   "case": "emits a message with totalMessageFees = 0 (unfunded child)",
+   "method": "ping",
+   "args": [
+    "0x3686d82081a0398196822CA2149D0569110001ad"
+   ],
+   "preset": "low",
+   "expect": "FINISHED_WITH_ERROR|MessageBudget",
+   "txId": "0xca726bf1afa7021a30950737b9903aea8d118aa5b6d2d7398d8baa6a1b05f16a",
+   "feeValue": "2000000000005176",
+   "quotedFeeValue": "2000000000005176",
+   "distribution": {
+    "leaderTimeunitsAllocation": "100",
+    "validatorTimeunitsAllocation": "200",
+    "appealRounds": "0",
+    "executionBudgetPerRound": "1000000000000000",
+    "executionConsumed": "0",
+    "totalMessageFees": "0",
+    "rotations": [
+     "1"
+    ],
+    "maxPriceGenPerTimeUnit": "2",
+    "storageFeeMaxGasPrice": "300000000",
+    "receiptFeeMaxGasPrice": "12000000"
+   },
+   "messageAllocations": null,
+   "validUntil": null,
+   "balanceBefore": "1429568073239917184",
+   "balanceAfterSubmit": "1427547107579912008",
+   "submittedAt": "2026-12-07T07:13:31.358Z",
+   "evmHash": "0x52a9f39b887f0bbbb1c26896e3fa61f71814aba56edc57b4e321a537644c337a",
+   "block": 866386,
+   "l2GasUsed": "2096566",
+   "l2GasCost": "20965660000000",
+   "status": "ACCEPTED",
+   "result": "FINISHED_WITH_ERROR",
+   "consensus": "MAJORITY_AGREE",
+   "rounds": "0",
+   "resolutionAction": "NoOp",
+   "appealQuote": {
+    "decisionId": "1",
+    "bond": "1400",
+    "funding": "2000000000014923",
+    "appealDeadline": "1796629531",
+    "quotedAt": 1796628145
+   }
+  },
+  {
+   "id": "P01",
+   "group": "posture",
+   "case": "CLI standard preset = 1 funded appeal round",
+   "method": "set_small",
+   "args": [
+    "standard"
+   ],
+   "preset": "standard",
+   "expect": "FINISHED_WITH_RETURN",
+   "txId": "0xaed42b3a3a13fead43499f59eb1284946feaf4c64d1e62259b8627fd030d0357",
+   "feeValue": "5000000000033329",
+   "quotedFeeValue": "5000000000033329",
+   "distribution": {
+    "leaderTimeunitsAllocation": "100",
+    "validatorTimeunitsAllocation": "200",
+    "appealRounds": "1",
+    "executionBudgetPerRound": "1000000000000000",
+    "executionConsumed": "0",
+    "totalMessageFees": "0",
+    "rotations": [
+     "1",
+     "1"
+    ],
+    "maxPriceGenPerTimeUnit": "2",
+    "storageFeeMaxGasPrice": "300000000",
+    "receiptFeeMaxGasPrice": "12000000"
+   },
+   "messageAllocations": null,
+   "validUntil": null,
+   "balanceBefore": "1427547107579912008",
+   "balanceAfterSubmit": "1422526111999878679",
+   "submittedAt": "2026-12-07T07:13:41.374Z",
+   "evmHash": "0x15a7e7bab4802b26ba9fdcfd0cc3f3ea09062724478dafca267e6851f76e99a9",
+   "block": 866395,
+   "l2GasUsed": "2099558",
+   "l2GasCost": "20995580000000",
+   "status": "ACCEPTED",
+   "result": "FINISHED_WITH_RETURN",
+   "consensus": "MAJORITY_AGREE",
+   "rounds": "1",
+   "resolutionAction": "NoOp",
+   "appeal": {
+    "charge": "9870",
+    "appealPrefundedRounds": "1",
+    "evmHash": "0xc64a879162cf83d78bcb7ebff7c2bb1876ebd13948b5f6e67b914532cd9e1da2",
+    "l2Gas": "24427650000000",
+    "balanceDelta": "-24427650009870",
+    "result": "0xaed42b3a3a13fead43499f59eb1284946feaf4c64d1e62259b8627fd030d0357",
+    "error": null,
+    "at": "2026-12-07T07:18:08.245Z"
+   },
+   "appealQuote": {
+    "decisionId": "2",
+    "bond": "2200",
+    "funding": "2000000000017064",
+    "appealDeadline": "1796629555",
+    "quotedAt": 1796628147
+   }
+  },
+  {
+   "id": "P02",
+   "group": "posture",
+   "case": "CLI high preset = 2 funded appeal rounds",
+   "method": "set_small",
+   "args": [
+    "high"
+   ],
+   "preset": "high",
+   "expect": "FINISHED_WITH_RETURN",
+   "txId": "0x324b8dcd0c1bfc844de74073cf44b0ea3a4a6b4da50e137c47852b2538e2639b",
+   "feeValue": "8000000000090000",
+   "quotedFeeValue": "8000000000090000",
+   "distribution": {
+    "leaderTimeunitsAllocation": "100",
+    "validatorTimeunitsAllocation": "200",
+    "appealRounds": "2",
+    "executionBudgetPerRound": "1000000000000000",
+    "executionConsumed": "0",
+    "totalMessageFees": "0",
+    "rotations": [
+     "1",
+     "1",
+     "1"
+    ],
+    "maxPriceGenPerTimeUnit": "2",
+    "storageFeeMaxGasPrice": "300000000",
+    "receiptFeeMaxGasPrice": "12000000"
+   },
+   "messageAllocations": null,
+   "validUntil": null,
+   "balanceBefore": "1422526111999878679",
+   "balanceAfterSubmit": "1414504827359788679",
+   "submittedAt": "2026-12-07T07:13:44.584Z",
+   "evmHash": "0x943c5f2cced8076e73d7167d4f56a59e0f2f9af74dcdb502f39e887377992b6e",
+   "block": 866397,
+   "l2GasUsed": "2128464",
+   "l2GasCost": "21284640000000",
+   "status": "ACCEPTED",
+   "result": "FINISHED_WITH_RETURN",
+   "consensus": "MAJORITY_AGREE",
+   "rounds": "0",
+   "resolutionAction": "NoOp",
+   "appealQuote": {
+    "decisionId": "1",
+    "bond": "1400",
+    "funding": "8470",
+    "appealDeadline": "1796629559",
+    "quotedAt": 1796628149
+   }
+  },
+  {
+   "id": "P03",
+   "group": "posture",
+   "case": "estimateTransactionFees({}) with omitted rotations funds maxRotations (3) per round",
+   "method": "set_small",
+   "args": [
+    "sdkdefault"
+   ],
+   "preset": "sdk-default",
+   "expect": "FINISHED_WITH_RETURN",
+   "txId": "0x90b5faf5b898416a462a5df1868f443e64e6fcee59ce93c6ea33dacd4a4061a0",
+   "feeValue": "4000000000010352",
+   "quotedFeeValue": "4000000000010352",
+   "distribution": {
+    "leaderTimeunitsAllocation": "100",
+    "validatorTimeunitsAllocation": "200",
+    "appealRounds": "0",
+    "executionBudgetPerRound": "1000000000000000",
+    "executionConsumed": "0",
+    "totalMessageFees": "0",
+    "rotations": [
+     "3"
+    ],
+    "maxPriceGenPerTimeUnit": "2",
+    "storageFeeMaxGasPrice": "300000000",
+    "receiptFeeMaxGasPrice": "12000000"
+   },
+   "messageAllocations": null,
+   "validUntil": null,
+   "balanceBefore": "1414504827359788679",
+   "balanceAfterSubmit": "1410484093589778327",
+   "submittedAt": "2026-12-07T07:13:47.629Z",
+   "evmHash": "0xa3242aa42f400f631c478f11c5039b25ea44cafd566625f69566f1588c06936c",
+   "block": 866399,
+   "l2GasUsed": "2073377",
+   "l2GasCost": "20733770000000",
+   "status": "ACCEPTED",
+   "result": "FINISHED_WITH_RETURN",
+   "consensus": "MAJORITY_AGREE",
+   "rounds": "0",
+   "resolutionAction": "NoOp",
+   "appealQuote": {
+    "decisionId": "1",
+    "bond": "1400",
+    "funding": "2000000000014923",
+    "appealDeadline": "1796629578",
+    "quotedAt": 1796628151
+   }
+  },
+  {
+   "id": "E01",
+   "group": "edge",
+   "case": "execution budget at the policy floor for a 15 KB write",
+   "method": "set_blob",
+   "args": [
+    15000
+   ],
+   "preset": "low",
+   "expect": "error",
+   "txId": "0x6eec96af3207cb5a97c9de04a5d48b989b7df6ee2be7fee3488f898294290629",
+   "feeValue": "4968160005176",
+   "quotedFeeValue": "4968160005176",
+   "distribution": {
+    "leaderTimeunitsAllocation": "100",
+    "validatorTimeunitsAllocation": "200",
+    "appealRounds": "0",
+    "executionBudgetPerRound": "2484080000000",
+    "executionConsumed": "0",
+    "totalMessageFees": "0",
+    "rotations": [
+     "1"
+    ],
+    "maxPriceGenPerTimeUnit": "2",
+    "storageFeeMaxGasPrice": "300000000",
+    "receiptFeeMaxGasPrice": "12000000"
+   },
+   "messageAllocations": null,
+   "validUntil": null,
+   "balanceBefore": "1410484093589778327",
+   "balanceAfterSubmit": "1410458619719773151",
+   "submittedAt": "2026-12-07T07:13:50.706Z",
+   "evmHash": "0xd0da91283b98aac72783379dfbd07f5c212240dfcaefcd5387e32d51b9a1a4bd",
+   "block": 866403,
+   "l2GasUsed": "2050571",
+   "l2GasCost": "20505710000000",
+   "status": "ACCEPTED",
+   "result": "FINISHED_WITH_ERROR",
+   "consensus": "MAJORITY_AGREE",
+   "rounds": "0",
+   "resolutionAction": "NoOp",
+   "appealQuote": {
+    "decisionId": "1",
+    "bond": "1400",
+    "funding": "4968160014923",
+    "appealDeadline": "1796629591",
+    "quotedAt": 1796628153
+   }
+  },
+  {
+   "id": "E02",
+   "group": "edge",
+   "case": "feeValue 10x the quote: is the surplus refunded?",
+   "method": "set_small",
+   "args": [
+    "over"
+   ],
+   "preset": "low",
+   "expect": "FINISHED_WITH_RETURN",
+   "txId": "0xfd92311593bb09dfc66309ef73b1a947426eec38014ddb69c7e0ae72a513d601",
+   "feeValue": "20000000000051760",
+   "quotedFeeValue": "2000000000005176",
+   "distribution": {
+    "leaderTimeunitsAllocation": "100",
+    "validatorTimeunitsAllocation": "200",
+    "appealRounds": "0",
+    "executionBudgetPerRound": "1000000000000000",
+    "executionConsumed": "0",
+    "totalMessageFees": "0",
+    "rotations": [
+     "1"
+    ],
+    "maxPriceGenPerTimeUnit": "2",
+    "storageFeeMaxGasPrice": "300000000",
+    "receiptFeeMaxGasPrice": "12000000"
+   },
+   "messageAllocations": null,
+   "validUntil": null,
+   "balanceBefore": "1410458619719773151",
+   "balanceAfterSubmit": "1390438113529721391",
+   "submittedAt": "2026-12-07T07:13:55.049Z",
+   "evmHash": "0xac7061e67e490f10315952643cfbc014219b4d1b6177561b1ea5ffbc6f040eef",
+   "block": 866407,
+   "l2GasUsed": "2050619",
+   "l2GasCost": "20506190000000",
+   "status": "ACCEPTED",
+   "result": "FINISHED_WITH_RETURN",
+   "consensus": "MAJORITY_AGREE",
+   "rounds": "0",
+   "resolutionAction": "NoOp",
+   "appealQuote": {
+    "decisionId": "1",
+    "bond": "1400",
+    "funding": "2000000000014923",
+    "appealDeadline": "1796629613",
+    "quotedAt": 1796628156
+   }
+  },
+  {
+   "id": "E03",
+   "group": "edge",
+   "case": "validUntil one hour in the past (docs: latest activation time)",
+   "method": "set_small",
+   "args": [
+    "expired"
+   ],
+   "preset": "low",
+   "expect": "not executed",
+   "txId": "0x2a3db11fc6e478763f6cffce95112143ee377b472c01d422f3f35bf0c4466e7e",
+   "feeValue": "2000000000005176",
+   "quotedFeeValue": "2000000000005176",
+   "distribution": {
+    "leaderTimeunitsAllocation": "100",
+    "validatorTimeunitsAllocation": "200",
+    "appealRounds": "0",
+    "executionBudgetPerRound": "1000000000000000",
+    "executionConsumed": "0",
+    "totalMessageFees": "0",
+    "rotations": [
+     "1"
+    ],
+    "maxPriceGenPerTimeUnit": "2",
+    "storageFeeMaxGasPrice": "300000000",
+    "receiptFeeMaxGasPrice": "12000000"
+   },
+   "messageAllocations": null,
+   "validUntil": "1796624043",
+   "balanceBefore": "1390438113529721391",
+   "balanceAfterSubmit": "1388417606979716215",
+   "submittedAt": "2026-12-07T07:14:04.633Z",
+   "evmHash": "0xe262e8bd89be880882a07f60d06d666eec24974d2d8835a330463862b056a4a6",
+   "block": 866412,
+   "l2GasUsed": "2050655",
+   "l2GasCost": "20506550000000",
+   "status": "CANCELED",
+   "result": "NOT_VOTED",
+   "consensus": "IDLE",
+   "rounds": "0",
+   "resolutionAction": "NoOp",
+   "refund": "4000000000010352",
+   "refundMoves": [
+    {
+     "block": 866549,
+     "delta": "4000000000010352",
+     "evmHash": "0xe1abde2b2247543076ea9fd2d6f4b24743e71d9dc8b902e696689e2bc7f0e18f",
+     "ownFinalizeGas": "0"
+    }
+   ],
+   "consumed": "-2000000000005176"
+  },
+  {
+   "id": "E04",
+   "group": "edge",
+   "case": "validUntil 20 s ahead: races activation",
+   "method": "set_small",
+   "args": [
+    "nearexpiry"
+   ],
+   "preset": "low",
+   "expect": "FINISHED_WITH_RETURN|not executed",
+   "txId": "0x65072dace145085e80f23707d86c021fe4a844f345c632b835ca4ea6580da748",
+   "feeValue": "2000000000005176",
+   "quotedFeeValue": "2000000000005176",
+   "distribution": {
+    "leaderTimeunitsAllocation": "100",
+    "validatorTimeunitsAllocation": "200",
+    "appealRounds": "0",
+    "executionBudgetPerRound": "1000000000000000",
+    "executionConsumed": "0",
+    "totalMessageFees": "0",
+    "rotations": [
+     "1"
+    ],
+    "maxPriceGenPerTimeUnit": "2",
+    "storageFeeMaxGasPrice": "300000000",
+    "receiptFeeMaxGasPrice": "12000000"
+   },
+   "messageAllocations": null,
+   "validUntil": "1796627666",
+   "balanceBefore": "1388417606979716215",
+   "balanceAfterSubmit": "1386396872939711039",
+   "submittedAt": "2026-12-07T07:14:07.681Z",
+   "evmHash": "0xe22aaf0d503cfd60db84ef17886066517e7a5b33f4a53619bf5b310c791ea38f",
+   "block": 866413,
+   "l2GasUsed": "2073404",
+   "l2GasCost": "20734040000000",
+   "status": "CANCELED",
+   "result": "NOT_VOTED",
+   "consensus": "IDLE",
+   "rounds": "0",
+   "resolutionAction": "NoOp",
+   "refund": "4000000000010352",
+   "refundMoves": [
+    {
+     "block": 866549,
+     "delta": "4000000000010352",
+     "evmHash": "0xe1abde2b2247543076ea9fd2d6f4b24743e71d9dc8b902e696689e2bc7f0e18f",
+     "ownFinalizeGas": "0"
+    }
+   ],
+   "consumed": "-2000000000005176"
+  },
+  {
+   "id": "E05",
+   "group": "edge",
+   "case": "receipt price ceiling 1 wei below live price, sent through the SDK",
+   "method": "set_small",
+   "args": [
+    "rcpt"
+   ],
+   "preset": "low",
+   "expect": "MaxPriceExceeded",
+   "txId": null,
+   "feeValue": "2000000000005176",
+   "quotedFeeValue": "2000000000005176",
+   "distribution": {
+    "leaderTimeunitsAllocation": "100",
+    "validatorTimeunitsAllocation": "200",
+    "appealRounds": "0",
+    "executionBudgetPerRound": "1000000000000000",
+    "executionConsumed": "0",
+    "totalMessageFees": "0",
+    "rotations": [
+     "1"
+    ],
+    "maxPriceGenPerTimeUnit": "2",
+    "storageFeeMaxGasPrice": "300000000",
+    "receiptFeeMaxGasPrice": "9999999"
+   },
+   "messageAllocations": null,
+   "validUntil": null,
+   "balanceBefore": "1386396872939711039",
+   "balanceAfterSubmit": "1386393922539711039",
+   "submittedAt": "2026-12-07T07:14:11.776Z",
+   "error": "Transaction reverted: EVM tx 0x8ac65aaa3327eee85943f6573bdd47e4b3c05fc48da0c78fe86a5431c943fecb",
+   "preflight": "broadcast and reverted on-chain",
+   "evmHash": "0x8ac65aaa3327eee85943f6573bdd47e4b3c05fc48da0c78fe86a5431c943fecb",
+   "l2Cost": "2950400000000",
+   "decoded": {
+    "selector": "0xb4132db3",
+    "name": "MaxPriceExceeded",
+    "signature": "MaxPriceExceeded(uint256,uint256)",
+    "meaning": "A current fee-unit price exceeds the caller's ceiling (`globalPrice`, `userMax`)",
+    "args": [
+     "10000000",
+     "9999999"
+    ]
+   }
+  },
+  {
+   "id": "E06",
+   "group": "edge",
+   "case": "feeValue = quote - 1 wei, sent through the SDK",
+   "method": "set_small",
+   "args": [
+    "under"
+   ],
+   "preset": "low",
+   "expect": "InsufficientFees",
+   "txId": null,
+   "feeValue": "2000000000005175",
+   "quotedFeeValue": "2000000000005176",
+   "distribution": {
+    "leaderTimeunitsAllocation": "100",
+    "validatorTimeunitsAllocation": "200",
+    "appealRounds": "0",
+    "executionBudgetPerRound": "1000000000000000",
+    "executionConsumed": "0",
+    "totalMessageFees": "0",
+    "rotations": [
+     "1"
+    ],
+    "maxPriceGenPerTimeUnit": "2",
+    "storageFeeMaxGasPrice": "300000000",
+    "receiptFeeMaxGasPrice": "12000000"
+   },
+   "messageAllocations": null,
+   "validUntil": null,
+   "balanceBefore": "1386393922539711039",
+   "balanceAfterSubmit": "1386393922539711039",
+   "submittedAt": "2026-12-07T07:14:14.593Z",
+   "error": "Transaction would revert: InsufficientFees (An unknown RPC error occurred.; execution reverted; 0x8d53e553)",
+   "preflight": "refused before broadcast (eth_estimateGas revert)",
+   "evmHash": null,
+   "l2Cost": "0",
+   "decoded": {
+    "selector": "0x8d53e553",
+    "name": "InsufficientFees",
+    "signature": "InsufficientFees()",
+    "meaning": "Total fees provided do not cover the operation",
+    "args": []
+   }
+  }
+ ],
+ "policy": {
+  "enabled": true,
+  "genPerTimeUnit": "1",
+  "storageUnitPrice": "250000000",
+  "receiptGasPrice": "10000000",
+  "executionBudgetFloor": "2484080000000",
+  "timeUnitOverlayBps": "0"
+ },
+ "account": "0x48f97cbe0BB2b4Fb1709792127EDc9038ED583F2",
+ "consensus": "0x0f4F0e05475723790E4a2ed0598370783C300926",
+ "feeManager": "0x8E8B6194020dB1CbEf9C6c9dcFeE8FfF1e5E33c3",
+ "epoch": {
+  "currentEpoch": "13",
+  "lastFinalizedEpoch": "12",
+  "activeValidatorsCount": "48",
+  "totalWeight": "17458064101588104007692",
+  "inflationRaw": "0",
+  "epochMinDuration": "86400",
+  "nextEpochEstimate": "2026-12-07T11:12:15.000Z",
+  "validatorMinStake": "42000 GEN",
+  "validatorMinStakeRaw": "42000000000000000000000",
+  "delegatorMinStake": "42 GEN",
+  "delegatorMinStakeRaw": "42000000000000000000"
+ },
+ "contract": "0x3686d82081a0398196822CA2149D0569110001ad"
+}

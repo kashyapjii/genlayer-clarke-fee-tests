@@ -1,0 +1,1957 @@
+[
+ {
+  "network": "clarke",
+  "feeManager": "0xd072dce2439d46C1F972810C6593D744c919b48a",
+  "policy": {
+   "GENPerTimeUnit": "1",
+   "storageUnitPrice": "250000000",
+   "quoteGasPrice": "0",
+   "receiptWrapperBytes": "1024",
+   "useChainDerivedReceiptPrice": true,
+   "l2GasPrice": "10000000"
+  },
+  "queriedAt": "2026-12-07T07:02:12.658Z",
+  "numOfValidators": 5,
+  "results": [
+   {
+    "tag": "defaults ar=0 rot=0",
+    "dist": {
+     "leaderTimeunitsAllocation": "100",
+     "validatorTimeunitsAllocation": "200",
+     "appealRounds": "0",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "0"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "1000000000002588"
+   },
+   {
+    "tag": "defaults ar=0 rot=1",
+    "dist": {
+     "leaderTimeunitsAllocation": "100",
+     "validatorTimeunitsAllocation": "200",
+     "appealRounds": "0",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "1"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "2000000000005176"
+   },
+   {
+    "tag": "defaults ar=0 rot=3",
+    "dist": {
+     "leaderTimeunitsAllocation": "100",
+     "validatorTimeunitsAllocation": "200",
+     "appealRounds": "0",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "3"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "4000000000010352"
+   },
+   {
+    "tag": "defaults ar=1 rot=0",
+    "dist": {
+     "leaderTimeunitsAllocation": "100",
+     "validatorTimeunitsAllocation": "200",
+     "appealRounds": "1",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "0",
+      "0"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "3000000000018429"
+   },
+   {
+    "tag": "defaults ar=1 rot=1",
+    "dist": {
+     "leaderTimeunitsAllocation": "100",
+     "validatorTimeunitsAllocation": "200",
+     "appealRounds": "1",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "1",
+      "1"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "5000000000033329"
+   },
+   {
+    "tag": "defaults ar=1 rot=3",
+    "dist": {
+     "leaderTimeunitsAllocation": "100",
+     "validatorTimeunitsAllocation": "200",
+     "appealRounds": "1",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "3",
+      "3"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "9000000000063129"
+   },
+   {
+    "tag": "defaults ar=2 rot=0",
+    "dist": {
+     "leaderTimeunitsAllocation": "100",
+     "validatorTimeunitsAllocation": "200",
+     "appealRounds": "2",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "0",
+      "0",
+      "0"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "5000000000049941"
+   },
+   {
+    "tag": "defaults ar=2 rot=1",
+    "dist": {
+     "leaderTimeunitsAllocation": "100",
+     "validatorTimeunitsAllocation": "200",
+     "appealRounds": "2",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "1",
+      "1",
+      "1"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "8000000000090000"
+   },
+   {
+    "tag": "defaults ar=2 rot=3",
+    "dist": {
+     "leaderTimeunitsAllocation": "100",
+     "validatorTimeunitsAllocation": "200",
+     "appealRounds": "2",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "3",
+      "3",
+      "3"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "14000000000170117"
+   },
+   {
+    "tag": "defaults ar=3 rot=0",
+    "dist": {
+     "leaderTimeunitsAllocation": "100",
+     "validatorTimeunitsAllocation": "200",
+     "appealRounds": "3",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "7000000000112794"
+   },
+   {
+    "tag": "defaults ar=3 rot=1",
+    "dist": {
+     "leaderTimeunitsAllocation": "100",
+     "validatorTimeunitsAllocation": "200",
+     "appealRounds": "3",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "1",
+      "1",
+      "1",
+      "1"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "11000000000203705"
+   },
+   {
+    "tag": "defaults ar=3 rot=3",
+    "dist": {
+     "leaderTimeunitsAllocation": "100",
+     "validatorTimeunitsAllocation": "200",
+     "appealRounds": "3",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "3",
+      "3",
+      "3",
+      "3"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "19000000000385529"
+   },
+   {
+    "tag": "docs profile example",
+    "dist": {
+     "leaderTimeunitsAllocation": "125",
+     "validatorTimeunitsAllocation": "250",
+     "appealRounds": "1",
+     "executionBudgetPerRound": "786500",
+     "totalMessageFees": "0",
+     "rotations": [
+      "1",
+      "1"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "3974161"
+   },
+   {
+    "tag": "random #0",
+    "dist": {
+     "leaderTimeunitsAllocation": "1",
+     "validatorTimeunitsAllocation": "600",
+     "appealRounds": "0",
+     "executionBudgetPerRound": "5000000000000000",
+     "totalMessageFees": "1000000000000000",
+     "rotations": [
+      "1"
+     ],
+     "maxPriceGenPerTimeUnit": "1",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "10000000000007061"
+   },
+   {
+    "tag": "random #1",
+    "dist": {
+     "leaderTimeunitsAllocation": "1000",
+     "validatorTimeunitsAllocation": "250",
+     "appealRounds": "0",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "1"
+     ],
+     "maxPriceGenPerTimeUnit": "1",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "2000000000005294"
+   },
+   {
+    "tag": "random #2",
+    "dist": {
+     "leaderTimeunitsAllocation": "30",
+     "validatorTimeunitsAllocation": "250",
+     "appealRounds": "3",
+     "executionBudgetPerRound": "5000000000000000",
+     "totalMessageFees": "1000000000000000",
+     "rotations": [
+      "3",
+      "2",
+      "2",
+      "0"
+     ],
+     "maxPriceGenPerTimeUnit": "1",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "70000000000119625"
+   },
+   {
+    "tag": "random #3",
+    "dist": {
+     "leaderTimeunitsAllocation": "600",
+     "validatorTimeunitsAllocation": "250",
+     "appealRounds": "2",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "1",
+      "1",
+      "1"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "8000000000127141"
+   },
+   {
+    "tag": "random #4",
+    "dist": {
+     "leaderTimeunitsAllocation": "1000",
+     "validatorTimeunitsAllocation": "30",
+     "appealRounds": "3",
+     "executionBudgetPerRound": "2484080000000",
+     "totalMessageFees": "1000000000000000",
+     "rotations": [
+      "3",
+      "0",
+      "2",
+      "1"
+     ],
+     "maxPriceGenPerTimeUnit": "5",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "32293040202797"
+   },
+   {
+    "tag": "random #5",
+    "dist": {
+     "leaderTimeunitsAllocation": "125",
+     "validatorTimeunitsAllocation": "200",
+     "appealRounds": "4",
+     "executionBudgetPerRound": "5000000000000000",
+     "totalMessageFees": "1000000000000000",
+     "rotations": [
+      "0",
+      "0",
+      "2",
+      "2",
+      "2"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "75000000000596467"
+   },
+   {
+    "tag": "random #6",
+    "dist": {
+     "leaderTimeunitsAllocation": "1",
+     "validatorTimeunitsAllocation": "600",
+     "appealRounds": "3",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "1000000000000000",
+     "rotations": [
+      "1",
+      "0",
+      "3",
+      "3"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "14000000001012330"
+   },
+   {
+    "tag": "random #7",
+    "dist": {
+     "leaderTimeunitsAllocation": "600",
+     "validatorTimeunitsAllocation": "1",
+     "appealRounds": "1",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "2",
+      "0"
+     ],
+     "maxPriceGenPerTimeUnit": "5",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "5000000000022423"
+   },
+   {
+    "tag": "random #8",
+    "dist": {
+     "leaderTimeunitsAllocation": "600",
+     "validatorTimeunitsAllocation": "30",
+     "appealRounds": "3",
+     "executionBudgetPerRound": "786500",
+     "totalMessageFees": "1000000000000000",
+     "rotations": [
+      "2",
+      "3",
+      "3",
+      "2"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "13463018"
+   },
+   {
+    "tag": "random #9",
+    "dist": {
+     "leaderTimeunitsAllocation": "100",
+     "validatorTimeunitsAllocation": "1",
+     "appealRounds": "0",
+     "executionBudgetPerRound": "2484080000000",
+     "totalMessageFees": "1000000000000000",
+     "rotations": [
+      "2"
+     ],
+     "maxPriceGenPerTimeUnit": "5",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "7452240001852"
+   },
+   {
+    "tag": "random #10",
+    "dist": {
+     "leaderTimeunitsAllocation": "100",
+     "validatorTimeunitsAllocation": "30",
+     "appealRounds": "2",
+     "executionBudgetPerRound": "5000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "0",
+      "2",
+      "0"
+     ],
+     "maxPriceGenPerTimeUnit": "5",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "35000000000034011"
+   },
+   {
+    "tag": "random #11",
+    "dist": {
+     "leaderTimeunitsAllocation": "1000",
+     "validatorTimeunitsAllocation": "30",
+     "appealRounds": "1",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "1000000000000000",
+     "rotations": [
+      "0",
+      "0"
+     ],
+     "maxPriceGenPerTimeUnit": "5",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "3000000000031680"
+   },
+   {
+    "tag": "random #12",
+    "dist": {
+     "leaderTimeunitsAllocation": "600",
+     "validatorTimeunitsAllocation": "250",
+     "appealRounds": "0",
+     "executionBudgetPerRound": "786500",
+     "totalMessageFees": "0",
+     "rotations": [
+      "3"
+     ],
+     "maxPriceGenPerTimeUnit": "1",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "3154705"
+   },
+   {
+    "tag": "random #13",
+    "dist": {
+     "leaderTimeunitsAllocation": "1",
+     "validatorTimeunitsAllocation": "250",
+     "appealRounds": "0",
+     "executionBudgetPerRound": "5000000000000000",
+     "totalMessageFees": "1000000000000000",
+     "rotations": [
+      "3"
+     ],
+     "maxPriceGenPerTimeUnit": "1",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "20000000000005887"
+   },
+   {
+    "tag": "random #14",
+    "dist": {
+     "leaderTimeunitsAllocation": "100",
+     "validatorTimeunitsAllocation": "200",
+     "appealRounds": "2",
+     "executionBudgetPerRound": "2484080000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "2",
+      "0",
+      "0"
+     ],
+     "maxPriceGenPerTimeUnit": "1000",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "17388587558823"
+   },
+   {
+    "tag": "random #15",
+    "dist": {
+     "leaderTimeunitsAllocation": "1",
+     "validatorTimeunitsAllocation": "30",
+     "appealRounds": "1",
+     "executionBudgetPerRound": "786500",
+     "totalMessageFees": "1000000000000000",
+     "rotations": [
+      "2",
+      "2"
+     ],
+     "maxPriceGenPerTimeUnit": "5",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "5522694"
+   },
+   {
+    "tag": "random #16",
+    "dist": {
+     "leaderTimeunitsAllocation": "1",
+     "validatorTimeunitsAllocation": "600",
+     "appealRounds": "2",
+     "executionBudgetPerRound": "786500",
+     "totalMessageFees": "0",
+     "rotations": [
+      "1",
+      "1",
+      "0"
+     ],
+     "maxPriceGenPerTimeUnit": "5",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "5972769"
+   },
+   {
+    "tag": "random #17",
+    "dist": {
+     "leaderTimeunitsAllocation": "1000",
+     "validatorTimeunitsAllocation": "250",
+     "appealRounds": "0",
+     "executionBudgetPerRound": "2484080000000",
+     "totalMessageFees": "1000000000000000",
+     "rotations": [
+      "0"
+     ],
+     "maxPriceGenPerTimeUnit": "1",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "2484080002647"
+   },
+   {
+    "tag": "random #18",
+    "dist": {
+     "leaderTimeunitsAllocation": "100",
+     "validatorTimeunitsAllocation": "1",
+     "appealRounds": "2",
+     "executionBudgetPerRound": "786500",
+     "totalMessageFees": "0",
+     "rotations": [
+      "3",
+      "2",
+      "1"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "8656105"
+   },
+   {
+    "tag": "random #19",
+    "dist": {
+     "leaderTimeunitsAllocation": "600",
+     "validatorTimeunitsAllocation": "600",
+     "appealRounds": "0",
+     "executionBudgetPerRound": "786500",
+     "totalMessageFees": "0",
+     "rotations": [
+      "2"
+     ],
+     "maxPriceGenPerTimeUnit": "5",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "2423029"
+   },
+   {
+    "tag": "random #20",
+    "dist": {
+     "leaderTimeunitsAllocation": "1",
+     "validatorTimeunitsAllocation": "30",
+     "appealRounds": "2",
+     "executionBudgetPerRound": "786500",
+     "totalMessageFees": "0",
+     "rotations": [
+      "0",
+      "1",
+      "2"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "6308412"
+   },
+   {
+    "tag": "random #21",
+    "dist": {
+     "leaderTimeunitsAllocation": "30",
+     "validatorTimeunitsAllocation": "600",
+     "appealRounds": "1",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "1000000000000000",
+     "rotations": [
+      "2",
+      "3"
+     ],
+     "maxPriceGenPerTimeUnit": "5",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "8000000000433252"
+   },
+   {
+    "tag": "random #22",
+    "dist": {
+     "leaderTimeunitsAllocation": "1000",
+     "validatorTimeunitsAllocation": "600",
+     "appealRounds": "0",
+     "executionBudgetPerRound": "786500",
+     "totalMessageFees": "0",
+     "rotations": [
+      "2"
+     ],
+     "maxPriceGenPerTimeUnit": "1",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "2373617"
+   },
+   {
+    "tag": "random #23",
+    "dist": {
+     "leaderTimeunitsAllocation": "125",
+     "validatorTimeunitsAllocation": "600",
+     "appealRounds": "4",
+     "executionBudgetPerRound": "5000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "0",
+      "2",
+      "2",
+      "2",
+      "2"
+     ],
+     "maxPriceGenPerTimeUnit": "1",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "85000000000922536"
+   },
+   {
+    "tag": "random #24",
+    "dist": {
+     "leaderTimeunitsAllocation": "30",
+     "validatorTimeunitsAllocation": "1",
+     "appealRounds": "1",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "0",
+      "0"
+     ],
+     "maxPriceGenPerTimeUnit": "1000",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "3000000000194441"
+   },
+   {
+    "tag": "random #25",
+    "dist": {
+     "leaderTimeunitsAllocation": "125",
+     "validatorTimeunitsAllocation": "1",
+     "appealRounds": "1",
+     "executionBudgetPerRound": "5000000000000000",
+     "totalMessageFees": "1000000000000000",
+     "rotations": [
+      "3",
+      "3"
+     ],
+     "maxPriceGenPerTimeUnit": "1",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "45000000000002223"
+   },
+   {
+    "tag": "random #26",
+    "dist": {
+     "leaderTimeunitsAllocation": "125",
+     "validatorTimeunitsAllocation": "250",
+     "appealRounds": "4",
+     "executionBudgetPerRound": "786500",
+     "totalMessageFees": "0",
+     "rotations": [
+      "0",
+      "2",
+      "2",
+      "1",
+      "3"
+     ],
+     "maxPriceGenPerTimeUnit": "1000",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "432649911"
+   },
+   {
+    "tag": "random #27",
+    "dist": {
+     "leaderTimeunitsAllocation": "1",
+     "validatorTimeunitsAllocation": "600",
+     "appealRounds": "1",
+     "executionBudgetPerRound": "5000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "3",
+      "2"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "40000000000144133"
+   },
+   {
+    "tag": "random #28",
+    "dist": {
+     "leaderTimeunitsAllocation": "125",
+     "validatorTimeunitsAllocation": "200",
+     "appealRounds": "4",
+     "executionBudgetPerRound": "786500",
+     "totalMessageFees": "1000000000000000",
+     "rotations": [
+      "1",
+      "1",
+      "2",
+      "2",
+      "3"
+     ],
+     "maxPriceGenPerTimeUnit": "5",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "15941837"
+   },
+   {
+    "tag": "random #29",
+    "dist": {
+     "leaderTimeunitsAllocation": "125",
+     "validatorTimeunitsAllocation": "250",
+     "appealRounds": "2",
+     "executionBudgetPerRound": "2484080000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "1",
+      "1",
+      "1"
+     ],
+     "maxPriceGenPerTimeUnit": "1000",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "19872696250000"
+   },
+   {
+    "tag": "random #30",
+    "dist": {
+     "leaderTimeunitsAllocation": "100",
+     "validatorTimeunitsAllocation": "200",
+     "appealRounds": "4",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "0",
+      "1",
+      "1",
+      "0",
+      "2"
+     ],
+     "maxPriceGenPerTimeUnit": "1",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "13000000000240141"
+   },
+   {
+    "tag": "random #31",
+    "dist": {
+     "leaderTimeunitsAllocation": "30",
+     "validatorTimeunitsAllocation": "250",
+     "appealRounds": "0",
+     "executionBudgetPerRound": "5000000000000000",
+     "totalMessageFees": "1000000000000000",
+     "rotations": [
+      "2"
+     ],
+     "maxPriceGenPerTimeUnit": "1000",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "15000000004517647"
+   },
+   {
+    "tag": "random #32",
+    "dist": {
+     "leaderTimeunitsAllocation": "125",
+     "validatorTimeunitsAllocation": "250",
+     "appealRounds": "1",
+     "executionBudgetPerRound": "2484080000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "0",
+      "1"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "9936320038426"
+   },
+   {
+    "tag": "random #33",
+    "dist": {
+     "leaderTimeunitsAllocation": "1000",
+     "validatorTimeunitsAllocation": "200",
+     "appealRounds": "3",
+     "executionBudgetPerRound": "2484080000000",
+     "totalMessageFees": "1000000000000000",
+     "rotations": [
+      "0",
+      "0",
+      "0",
+      "1"
+     ],
+     "maxPriceGenPerTimeUnit": "1",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "19872640095694"
+   },
+   {
+    "tag": "random #34",
+    "dist": {
+     "leaderTimeunitsAllocation": "1000",
+     "validatorTimeunitsAllocation": "1",
+     "appealRounds": "3",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "3",
+      "3",
+      "1",
+      "3"
+     ],
+     "maxPriceGenPerTimeUnit": "5",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "17000000000179102"
+   },
+   {
+    "tag": "random #35",
+    "dist": {
+     "leaderTimeunitsAllocation": "30",
+     "validatorTimeunitsAllocation": "30",
+     "appealRounds": "0",
+     "executionBudgetPerRound": "786500",
+     "totalMessageFees": "0",
+     "rotations": [
+      "2"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "2360770"
+   },
+   {
+    "tag": "random #36",
+    "dist": {
+     "leaderTimeunitsAllocation": "125",
+     "validatorTimeunitsAllocation": "250",
+     "appealRounds": "0",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "2"
+     ],
+     "maxPriceGenPerTimeUnit": "1000",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "3000000004852941"
+   },
+   {
+    "tag": "random #37",
+    "dist": {
+     "leaderTimeunitsAllocation": "1000",
+     "validatorTimeunitsAllocation": "250",
+     "appealRounds": "0",
+     "executionBudgetPerRound": "5000000000000000",
+     "totalMessageFees": "1000000000000000",
+     "rotations": [
+      "1"
+     ],
+     "maxPriceGenPerTimeUnit": "1000",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "10000000005294117"
+   },
+   {
+    "tag": "random #38",
+    "dist": {
+     "leaderTimeunitsAllocation": "1000",
+     "validatorTimeunitsAllocation": "600",
+     "appealRounds": "0",
+     "executionBudgetPerRound": "5000000000000000",
+     "totalMessageFees": "1000000000000000",
+     "rotations": [
+      "3"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "20000000000037647"
+   },
+   {
+    "tag": "random #39",
+    "dist": {
+     "leaderTimeunitsAllocation": "100",
+     "validatorTimeunitsAllocation": "600",
+     "appealRounds": "4",
+     "executionBudgetPerRound": "2484080000000",
+     "totalMessageFees": "1000000000000000",
+     "rotations": [
+      "0",
+      "0",
+      "0",
+      "1",
+      "1"
+     ],
+     "maxPriceGenPerTimeUnit": "1",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "27324880582747"
+   },
+   {
+    "tag": "random #40",
+    "dist": {
+     "leaderTimeunitsAllocation": "125",
+     "validatorTimeunitsAllocation": "1",
+     "appealRounds": "4",
+     "executionBudgetPerRound": "786500",
+     "totalMessageFees": "1000000000000000",
+     "rotations": [
+      "2",
+      "0",
+      "1",
+      "1",
+      "1"
+     ],
+     "maxPriceGenPerTimeUnit": "5",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "11033061"
+   },
+   {
+    "tag": "random #41",
+    "dist": {
+     "leaderTimeunitsAllocation": "600",
+     "validatorTimeunitsAllocation": "200",
+     "appealRounds": "4",
+     "executionBudgetPerRound": "5000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "2",
+      "0",
+      "0",
+      "0",
+      "1"
+     ],
+     "maxPriceGenPerTimeUnit": "1",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "60000000000183682"
+   },
+   {
+    "tag": "random #42",
+    "dist": {
+     "leaderTimeunitsAllocation": "125",
+     "validatorTimeunitsAllocation": "600",
+     "appealRounds": "4",
+     "executionBudgetPerRound": "2484080000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "2",
+      "0",
+      "1",
+      "0",
+      "3"
+     ],
+     "maxPriceGenPerTimeUnit": "1",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "37261200857893"
+   },
+   {
+    "tag": "random #43",
+    "dist": {
+     "leaderTimeunitsAllocation": "30",
+     "validatorTimeunitsAllocation": "250",
+     "appealRounds": "1",
+     "executionBudgetPerRound": "5000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "2",
+      "1"
+     ],
+     "maxPriceGenPerTimeUnit": "1000",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "30000000021492941"
+   },
+   {
+    "tag": "random #44",
+    "dist": {
+     "leaderTimeunitsAllocation": "100",
+     "validatorTimeunitsAllocation": "250",
+     "appealRounds": "0",
+     "executionBudgetPerRound": "5000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "2"
+     ],
+     "maxPriceGenPerTimeUnit": "1",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "15000000000004764"
+   },
+   {
+    "tag": "random #45",
+    "dist": {
+     "leaderTimeunitsAllocation": "30",
+     "validatorTimeunitsAllocation": "250",
+     "appealRounds": "0",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "2"
+     ],
+     "maxPriceGenPerTimeUnit": "1000",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "3000000004517647"
+   },
+   {
+    "tag": "random #46",
+    "dist": {
+     "leaderTimeunitsAllocation": "30",
+     "validatorTimeunitsAllocation": "1",
+     "appealRounds": "1",
+     "executionBudgetPerRound": "5000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "0",
+      "1"
+     ],
+     "maxPriceGenPerTimeUnit": "1000",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "20000000000304176"
+   },
+   {
+    "tag": "random #47",
+    "dist": {
+     "leaderTimeunitsAllocation": "1",
+     "validatorTimeunitsAllocation": "30",
+     "appealRounds": "1",
+     "executionBudgetPerRound": "2484080000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "0",
+      "0"
+     ],
+     "maxPriceGenPerTimeUnit": "5",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "7452240006558"
+   },
+   {
+    "tag": "random #48",
+    "dist": {
+     "leaderTimeunitsAllocation": "1000",
+     "validatorTimeunitsAllocation": "1",
+     "appealRounds": "3",
+     "executionBudgetPerRound": "5000000000000000",
+     "totalMessageFees": "1000000000000000",
+     "rotations": [
+      "0",
+      "1",
+      "3",
+      "0"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "55000000000047861"
+   },
+   {
+    "tag": "random #49",
+    "dist": {
+     "leaderTimeunitsAllocation": "1000",
+     "validatorTimeunitsAllocation": "600",
+     "appealRounds": "3",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "1000000000000000",
+     "rotations": [
+      "3",
+      "2",
+      "3",
+      "2"
+     ],
+     "maxPriceGenPerTimeUnit": "1000",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "17000000508047058"
+   },
+   {
+    "tag": "random #50",
+    "dist": {
+     "leaderTimeunitsAllocation": "100",
+     "validatorTimeunitsAllocation": "200",
+     "appealRounds": "1",
+     "executionBudgetPerRound": "5000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "1",
+      "1"
+     ],
+     "maxPriceGenPerTimeUnit": "1",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "25000000000016664"
+   },
+   {
+    "tag": "random #51",
+    "dist": {
+     "leaderTimeunitsAllocation": "600",
+     "validatorTimeunitsAllocation": "1",
+     "appealRounds": "1",
+     "executionBudgetPerRound": "2484080000000",
+     "totalMessageFees": "1000000000000000",
+     "rotations": [
+      "1",
+      "1"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "12420400010816"
+   },
+   {
+    "tag": "random #52",
+    "dist": {
+     "leaderTimeunitsAllocation": "600",
+     "validatorTimeunitsAllocation": "1",
+     "appealRounds": "0",
+     "executionBudgetPerRound": "5000000000000000",
+     "totalMessageFees": "1000000000000000",
+     "rotations": [
+      "2"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "15000000000004270"
+   },
+   {
+    "tag": "random #53",
+    "dist": {
+     "leaderTimeunitsAllocation": "125",
+     "validatorTimeunitsAllocation": "1",
+     "appealRounds": "4",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "0",
+      "3",
+      "2",
+      "1",
+      "2"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "17000000000012366"
+   },
+   {
+    "tag": "random #54",
+    "dist": {
+     "leaderTimeunitsAllocation": "1",
+     "validatorTimeunitsAllocation": "30",
+     "appealRounds": "4",
+     "executionBudgetPerRound": "5000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "0",
+      "0",
+      "3",
+      "3",
+      "2"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "85000000000099563"
+   },
+   {
+    "tag": "random #55",
+    "dist": {
+     "leaderTimeunitsAllocation": "1000",
+     "validatorTimeunitsAllocation": "30",
+     "appealRounds": "0",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "0"
+     ],
+     "maxPriceGenPerTimeUnit": "1000",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "1000000001352941"
+   },
+   {
+    "tag": "random #56",
+    "dist": {
+     "leaderTimeunitsAllocation": "125",
+     "validatorTimeunitsAllocation": "30",
+     "appealRounds": "0",
+     "executionBudgetPerRound": "5000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "2"
+     ],
+     "maxPriceGenPerTimeUnit": "1",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "15000000000000970"
+   },
+   {
+    "tag": "random #57",
+    "dist": {
+     "leaderTimeunitsAllocation": "1000",
+     "validatorTimeunitsAllocation": "200",
+     "appealRounds": "0",
+     "executionBudgetPerRound": "5000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "1"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "10000000000009411"
+   },
+   {
+    "tag": "random #58",
+    "dist": {
+     "leaderTimeunitsAllocation": "600",
+     "validatorTimeunitsAllocation": "600",
+     "appealRounds": "3",
+     "executionBudgetPerRound": "5000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "1",
+      "1",
+      "2",
+      "2"
+     ],
+     "maxPriceGenPerTimeUnit": "1000",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "65000000427764705"
+   },
+   {
+    "tag": "random #59",
+    "dist": {
+     "leaderTimeunitsAllocation": "1000",
+     "validatorTimeunitsAllocation": "600",
+     "appealRounds": "1",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "0",
+      "2"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "5000000000143694"
+   }
+  ]
+ },
+ {
+  "network": "bradbury-phase3",
+  "feeManager": "0x8E8B6194020dB1CbEf9C6c9dcFeE8FfF1e5E33c3",
+  "policy": {
+   "GENPerTimeUnit": "1",
+   "storageUnitPrice": "250000000",
+   "quoteGasPrice": "0",
+   "receiptWrapperBytes": "1024",
+   "useChainDerivedReceiptPrice": true,
+   "l2GasPrice": "10000000"
+  },
+  "queriedAt": "2026-12-07T07:02:18.895Z",
+  "numOfValidators": 5,
+  "results": [
+   {
+    "tag": "defaults ar=0 rot=0",
+    "dist": {
+     "leaderTimeunitsAllocation": "100",
+     "validatorTimeunitsAllocation": "200",
+     "appealRounds": "0",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "0"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "1000000000002588"
+   },
+   {
+    "tag": "defaults ar=0 rot=1",
+    "dist": {
+     "leaderTimeunitsAllocation": "100",
+     "validatorTimeunitsAllocation": "200",
+     "appealRounds": "0",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "1"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "2000000000005176"
+   },
+   {
+    "tag": "defaults ar=0 rot=3",
+    "dist": {
+     "leaderTimeunitsAllocation": "100",
+     "validatorTimeunitsAllocation": "200",
+     "appealRounds": "0",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "3"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "4000000000010352"
+   },
+   {
+    "tag": "defaults ar=1 rot=0",
+    "dist": {
+     "leaderTimeunitsAllocation": "100",
+     "validatorTimeunitsAllocation": "200",
+     "appealRounds": "1",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "0",
+      "0"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "3000000000018429"
+   },
+   {
+    "tag": "defaults ar=1 rot=1",
+    "dist": {
+     "leaderTimeunitsAllocation": "100",
+     "validatorTimeunitsAllocation": "200",
+     "appealRounds": "1",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "1",
+      "1"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "5000000000033329"
+   },
+   {
+    "tag": "defaults ar=1 rot=3",
+    "dist": {
+     "leaderTimeunitsAllocation": "100",
+     "validatorTimeunitsAllocation": "200",
+     "appealRounds": "1",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "3",
+      "3"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "9000000000063129"
+   },
+   {
+    "tag": "defaults ar=2 rot=0",
+    "dist": {
+     "leaderTimeunitsAllocation": "100",
+     "validatorTimeunitsAllocation": "200",
+     "appealRounds": "2",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "0",
+      "0",
+      "0"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "5000000000049941"
+   },
+   {
+    "tag": "defaults ar=2 rot=1",
+    "dist": {
+     "leaderTimeunitsAllocation": "100",
+     "validatorTimeunitsAllocation": "200",
+     "appealRounds": "2",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "1",
+      "1",
+      "1"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "8000000000090000"
+   },
+   {
+    "tag": "defaults ar=2 rot=3",
+    "dist": {
+     "leaderTimeunitsAllocation": "100",
+     "validatorTimeunitsAllocation": "200",
+     "appealRounds": "2",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "3",
+      "3",
+      "3"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "14000000000170117"
+   },
+   {
+    "tag": "defaults ar=3 rot=0",
+    "dist": {
+     "leaderTimeunitsAllocation": "100",
+     "validatorTimeunitsAllocation": "200",
+     "appealRounds": "3",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "7000000000112794"
+   },
+   {
+    "tag": "defaults ar=3 rot=1",
+    "dist": {
+     "leaderTimeunitsAllocation": "100",
+     "validatorTimeunitsAllocation": "200",
+     "appealRounds": "3",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "1",
+      "1",
+      "1",
+      "1"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "11000000000203705"
+   },
+   {
+    "tag": "defaults ar=3 rot=3",
+    "dist": {
+     "leaderTimeunitsAllocation": "100",
+     "validatorTimeunitsAllocation": "200",
+     "appealRounds": "3",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "3",
+      "3",
+      "3",
+      "3"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "19000000000385529"
+   },
+   {
+    "tag": "docs profile example",
+    "dist": {
+     "leaderTimeunitsAllocation": "125",
+     "validatorTimeunitsAllocation": "250",
+     "appealRounds": "1",
+     "executionBudgetPerRound": "786500",
+     "totalMessageFees": "0",
+     "rotations": [
+      "1",
+      "1"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "3974161"
+   },
+   {
+    "tag": "random #0",
+    "dist": {
+     "leaderTimeunitsAllocation": "1",
+     "validatorTimeunitsAllocation": "600",
+     "appealRounds": "0",
+     "executionBudgetPerRound": "5000000000000000",
+     "totalMessageFees": "1000000000000000",
+     "rotations": [
+      "1"
+     ],
+     "maxPriceGenPerTimeUnit": "1",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "10000000000007061"
+   },
+   {
+    "tag": "random #1",
+    "dist": {
+     "leaderTimeunitsAllocation": "1000",
+     "validatorTimeunitsAllocation": "250",
+     "appealRounds": "0",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "1"
+     ],
+     "maxPriceGenPerTimeUnit": "1",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "2000000000005294"
+   },
+   {
+    "tag": "random #2",
+    "dist": {
+     "leaderTimeunitsAllocation": "30",
+     "validatorTimeunitsAllocation": "250",
+     "appealRounds": "3",
+     "executionBudgetPerRound": "5000000000000000",
+     "totalMessageFees": "1000000000000000",
+     "rotations": [
+      "3",
+      "2",
+      "2",
+      "0"
+     ],
+     "maxPriceGenPerTimeUnit": "1",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "70000000000119625"
+   },
+   {
+    "tag": "random #3",
+    "dist": {
+     "leaderTimeunitsAllocation": "600",
+     "validatorTimeunitsAllocation": "250",
+     "appealRounds": "2",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "1",
+      "1",
+      "1"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "8000000000127141"
+   },
+   {
+    "tag": "random #4",
+    "dist": {
+     "leaderTimeunitsAllocation": "1000",
+     "validatorTimeunitsAllocation": "30",
+     "appealRounds": "3",
+     "executionBudgetPerRound": "2484080000000",
+     "totalMessageFees": "1000000000000000",
+     "rotations": [
+      "3",
+      "0",
+      "2",
+      "1"
+     ],
+     "maxPriceGenPerTimeUnit": "5",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "32293040202797"
+   },
+   {
+    "tag": "random #5",
+    "dist": {
+     "leaderTimeunitsAllocation": "125",
+     "validatorTimeunitsAllocation": "200",
+     "appealRounds": "4",
+     "executionBudgetPerRound": "5000000000000000",
+     "totalMessageFees": "1000000000000000",
+     "rotations": [
+      "0",
+      "0",
+      "2",
+      "2",
+      "2"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "75000000000596467"
+   },
+   {
+    "tag": "random #6",
+    "dist": {
+     "leaderTimeunitsAllocation": "1",
+     "validatorTimeunitsAllocation": "600",
+     "appealRounds": "3",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "1000000000000000",
+     "rotations": [
+      "1",
+      "0",
+      "3",
+      "3"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "14000000001012330"
+   },
+   {
+    "tag": "random #7",
+    "dist": {
+     "leaderTimeunitsAllocation": "600",
+     "validatorTimeunitsAllocation": "1",
+     "appealRounds": "1",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "2",
+      "0"
+     ],
+     "maxPriceGenPerTimeUnit": "5",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "5000000000022423"
+   },
+   {
+    "tag": "random #8",
+    "dist": {
+     "leaderTimeunitsAllocation": "600",
+     "validatorTimeunitsAllocation": "30",
+     "appealRounds": "3",
+     "executionBudgetPerRound": "786500",
+     "totalMessageFees": "1000000000000000",
+     "rotations": [
+      "2",
+      "3",
+      "3",
+      "2"
+     ],
+     "maxPriceGenPerTimeUnit": "2",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "13463018"
+   },
+   {
+    "tag": "random #9",
+    "dist": {
+     "leaderTimeunitsAllocation": "100",
+     "validatorTimeunitsAllocation": "1",
+     "appealRounds": "0",
+     "executionBudgetPerRound": "2484080000000",
+     "totalMessageFees": "1000000000000000",
+     "rotations": [
+      "2"
+     ],
+     "maxPriceGenPerTimeUnit": "5",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "7452240001852"
+   },
+   {
+    "tag": "random #10",
+    "dist": {
+     "leaderTimeunitsAllocation": "100",
+     "validatorTimeunitsAllocation": "30",
+     "appealRounds": "2",
+     "executionBudgetPerRound": "5000000000000000",
+     "totalMessageFees": "0",
+     "rotations": [
+      "0",
+      "2",
+      "0"
+     ],
+     "maxPriceGenPerTimeUnit": "5",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "35000000000034011"
+   },
+   {
+    "tag": "random #11",
+    "dist": {
+     "leaderTimeunitsAllocation": "1000",
+     "validatorTimeunitsAllocation": "30",
+     "appealRounds": "1",
+     "executionBudgetPerRound": "1000000000000000",
+     "totalMessageFees": "1000000000000000",
+     "rotations": [
+      "0",
+      "0"
+     ],
+     "maxPriceGenPerTimeUnit": "5",
+     "executionConsumed": "0",
+     "storageFeeMaxGasPrice": "300000000",
+     "receiptFeeMaxGasPrice": "12000000"
+    },
+    "roundFees": "3000000000031680"
+   }
+  ]
+ }
+]

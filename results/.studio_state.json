@@ -1,0 +1,319 @@
+{
+ "policy": {
+  "enabled": true,
+  "genPerTimeUnit": "1",
+  "storageUnitPrice": "250000000",
+  "receiptGasPrice": "250000000",
+  "executionBudgetFloor": "78852000000000",
+  "timeUnitOverlayBps": "1500"
+ },
+ "contract": "0xA98B21e11c949048322B78Ee29fcd8eb1Cb04bbb",
+ "account": "0xb4827b131A5596CBe417D94e1bc2ecA65B37B128",
+ "submittedAt": "2026-12-07T07:10:05.366Z",
+ "txs": [
+  {
+   "id": "S00",
+   "method": "deploy",
+   "hash": "0x2fa2ab826acc796f571289c3dabd460728cd0a469c656b0c63abb3f5067276fc",
+   "feeValue": "50000000000005176",
+   "distribution": {
+    "leaderTimeunitsAllocation": "100",
+    "validatorTimeunitsAllocation": "200",
+    "appealRounds": "0",
+    "executionBudgetPerRound": "25000000000000000",
+    "executionConsumed": "0",
+    "totalMessageFees": "0",
+    "rotations": [
+     "1"
+    ],
+    "maxPriceGenPerTimeUnit": "2",
+    "storageFeeMaxGasPrice": "300000000",
+    "receiptFeeMaxGasPrice": "300000000"
+   }
+  },
+  {
+   "id": "S01",
+   "method": "set_small",
+   "args": [
+    "hello"
+   ],
+   "hash": "0x83028dc3f061e9bf1b8b76e93f508fd1f6051c99a938529ecffcfb223ba1b148",
+   "feeValue": "189246000005176",
+   "distribution": {
+    "leaderTimeunitsAllocation": "100",
+    "validatorTimeunitsAllocation": "200",
+    "appealRounds": "0",
+    "executionBudgetPerRound": "94623000000000",
+    "executionConsumed": "0",
+    "totalMessageFees": "0",
+    "rotations": [
+     "1"
+    ],
+    "maxPriceGenPerTimeUnit": "2",
+    "storageFeeMaxGasPrice": "300000000",
+    "receiptFeeMaxGasPrice": "300000000"
+   },
+   "observed": {
+    "executionFeeConsumed": "78628500000000",
+    "executionFeeReportTotal": "78628000000000",
+    "observedExecutionFee": "78628500000000",
+    "genvmExecutionRequired": "78852500000000",
+    "observedExecutionBudget": "78852500000000",
+    "recommendedExecutionBudgetPerRound": "94623000000000",
+    "genvmMessageFeeConsumed": "0",
+    "messageFeeBudget": "0",
+    "messageFeeConsumed": "0",
+    "messageFeeRefunded": "0",
+    "internalDeclaredBudget": "0",
+    "externalMessageReserved": "0",
+    "externalMessageReimbursed": "0",
+    "externalMessageRemainder": "0",
+    "recommendedTotalMessageFees": "0"
+   },
+   "estimateError": null,
+   "submitError": null
+  },
+  {
+   "id": "S02",
+   "method": "set_blob",
+   "args": [
+    1000
+   ],
+   "hash": "0xff0b0f328a97646e07abed7c42e5308b1d4c186e0077f4b05e52d292778e2e74",
+   "feeValue": "189264600005176",
+   "distribution": {
+    "leaderTimeunitsAllocation": "100",
+    "validatorTimeunitsAllocation": "200",
+    "appealRounds": "0",
+    "executionBudgetPerRound": "94632300000000",
+    "executionConsumed": "0",
+    "totalMessageFees": "0",
+    "rotations": [
+     "1"
+    ],
+    "maxPriceGenPerTimeUnit": "2",
+    "storageFeeMaxGasPrice": "300000000",
+    "receiptFeeMaxGasPrice": "300000000"
+   },
+   "observed": {
+    "executionFeeConsumed": "78636250000000",
+    "executionFeeReportTotal": "78628000000000",
+    "observedExecutionFee": "78636250000000",
+    "genvmExecutionRequired": "78860250000000",
+    "observedExecutionBudget": "78860250000000",
+    "recommendedExecutionBudgetPerRound": "94632300000000",
+    "genvmMessageFeeConsumed": "0",
+    "messageFeeBudget": "0",
+    "messageFeeConsumed": "0",
+    "messageFeeRefunded": "0",
+    "internalDeclaredBudget": "0",
+    "externalMessageReserved": "0",
+    "externalMessageReimbursed": "0",
+    "externalMessageRemainder": "0",
+    "recommendedTotalMessageFees": "0"
+   },
+   "estimateError": null,
+   "submitError": null
+  },
+  {
+   "id": "S03",
+   "method": "set_blob",
+   "args": [
+    15000
+   ],
+   "hash": "0x04f1cbc9bde3c61bc3304e826bbe807acdb891a953931807f49cebc33e54b54f",
+   "feeValue": "189526800005176",
+   "distribution": {
+    "leaderTimeunitsAllocation": "100",
+    "validatorTimeunitsAllocation": "200",
+    "appealRounds": "0",
+    "executionBudgetPerRound": "94763400000000",
+    "executionConsumed": "0",
+    "totalMessageFees": "0",
+    "rotations": [
+     "1"
+    ],
+    "maxPriceGenPerTimeUnit": "2",
+    "storageFeeMaxGasPrice": "300000000",
+    "receiptFeeMaxGasPrice": "300000000"
+   },
+   "observed": {
+    "executionFeeConsumed": "78745500000000",
+    "executionFeeReportTotal": "78628000000000",
+    "observedExecutionFee": "78745500000000",
+    "genvmExecutionRequired": "78969500000000",
+    "observedExecutionBudget": "78969500000000",
+    "recommendedExecutionBudgetPerRound": "94763400000000",
+    "genvmMessageFeeConsumed": "0",
+    "messageFeeBudget": "0",
+    "messageFeeConsumed": "0",
+    "messageFeeRefunded": "0",
+    "internalDeclaredBudget": "0",
+    "externalMessageReserved": "0",
+    "externalMessageReimbursed": "0",
+    "externalMessageRemainder": "0",
+    "recommendedTotalMessageFees": "0"
+   },
+   "estimateError": null,
+   "submitError": null
+  },
+  {
+   "id": "S04",
+   "method": "llm_word",
+   "args": [],
+   "hash": "0xe6c446724d27faa3f52a5c534a13237203d09c2ee73caed452aeb9db447af88d",
+   "feeValue": "189351600005176",
+   "distribution": {
+    "leaderTimeunitsAllocation": "100",
+    "validatorTimeunitsAllocation": "200",
+    "appealRounds": "0",
+    "executionBudgetPerRound": "94675800000000",
+    "executionConsumed": "0",
+    "totalMessageFees": "0",
+    "rotations": [
+     "1"
+    ],
+    "maxPriceGenPerTimeUnit": "2",
+    "storageFeeMaxGasPrice": "300000000",
+    "receiptFeeMaxGasPrice": "300000000"
+   },
+   "observed": {
+    "executionFeeConsumed": "78656500000000",
+    "executionFeeReportTotal": "78656000000000",
+    "observedExecutionFee": "78656500000000",
+    "genvmExecutionRequired": "78896500000000",
+    "observedExecutionBudget": "78896500000000",
+    "recommendedExecutionBudgetPerRound": "94675800000000",
+    "genvmMessageFeeConsumed": "0",
+    "messageFeeBudget": "0",
+    "messageFeeConsumed": "0",
+    "messageFeeRefunded": "0",
+    "internalDeclaredBudget": "0",
+    "externalMessageReserved": "0",
+    "externalMessageReimbursed": "0",
+    "externalMessageRemainder": "0",
+    "recommendedTotalMessageFees": "0"
+   },
+   "estimateError": null,
+   "submitError": null
+  },
+  {
+   "id": "S05",
+   "method": "web_len",
+   "args": [
+    "https://example.com"
+   ],
+   "hash": "0x5aa980289f5d2435baaee4af7bfb04f1a11b8eb0eb7b4be05f336d5e2655a3c6",
+   "feeValue": "189313200005176",
+   "distribution": {
+    "leaderTimeunitsAllocation": "100",
+    "validatorTimeunitsAllocation": "200",
+    "appealRounds": "0",
+    "executionBudgetPerRound": "94656600000000",
+    "executionConsumed": "0",
+    "totalMessageFees": "0",
+    "rotations": [
+     "1"
+    ],
+    "maxPriceGenPerTimeUnit": "2",
+    "storageFeeMaxGasPrice": "300000000",
+    "receiptFeeMaxGasPrice": "300000000"
+   },
+   "observed": {
+    "executionFeeConsumed": "78640500000000",
+    "executionFeeReportTotal": "78640000000000",
+    "observedExecutionFee": "78640500000000",
+    "genvmExecutionRequired": "78880500000000",
+    "observedExecutionBudget": "78880500000000",
+    "recommendedExecutionBudgetPerRound": "94656600000000",
+    "genvmMessageFeeConsumed": "0",
+    "messageFeeBudget": "0",
+    "messageFeeConsumed": "0",
+    "messageFeeRefunded": "0",
+    "internalDeclaredBudget": "0",
+    "externalMessageReserved": "0",
+    "externalMessageReimbursed": "0",
+    "externalMessageRemainder": "0",
+    "recommendedTotalMessageFees": "0"
+   },
+   "estimateError": null,
+   "submitError": null
+  },
+  {
+   "id": "S06",
+   "method": "fail",
+   "args": [],
+   "hash": "0x137bf491ac94d85d37a1b8081fb262a52e71381059b78361becbbb37df6076c9",
+   "feeValue": "50000000000005176",
+   "distribution": {
+    "leaderTimeunitsAllocation": "100",
+    "validatorTimeunitsAllocation": "200",
+    "appealRounds": "0",
+    "executionBudgetPerRound": "25000000000000000",
+    "executionConsumed": "0",
+    "totalMessageFees": "0",
+    "rotations": [
+     "1"
+    ],
+    "maxPriceGenPerTimeUnit": "2",
+    "storageFeeMaxGasPrice": "300000000",
+    "receiptFeeMaxGasPrice": "300000000"
+   },
+   "observed": null,
+   "estimateError": "Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nDetails: execution failed\nVersion: viem@2.58.10",
+   "submitError": null
+  },
+  {
+   "id": "S07",
+   "method": "ping",
+   "args": [
+    "0xA98B21e11c949048322B78Ee29fcd8eb1Cb04bbb"
+   ],
+   "hash": "0x0d07203b5dd67df6a6dce2642f4000f9c4a854f110bdd362b9b77b405cc0aaef",
+   "feeValue": "50000000000005176",
+   "distribution": {
+    "leaderTimeunitsAllocation": "100",
+    "validatorTimeunitsAllocation": "200",
+    "appealRounds": "0",
+    "executionBudgetPerRound": "25000000000000000",
+    "executionConsumed": "0",
+    "totalMessageFees": "0",
+    "rotations": [
+     "1"
+    ],
+    "maxPriceGenPerTimeUnit": "2",
+    "storageFeeMaxGasPrice": "300000000",
+    "receiptFeeMaxGasPrice": "300000000"
+   },
+   "observed": null,
+   "estimateError": "Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nDetails: execution failed\nVersion: viem@2.58.10",
+   "submitError": null
+  },
+  {
+   "id": "S08",
+   "method": "ping",
+   "args": [
+    "0xA98B21e11c949048322B78Ee29fcd8eb1Cb04bbb"
+   ],
+   "hash": "0x907c13a51b257091d026e876d978e9408c1c0174572b47fb853f07c701162383",
+   "feeValue": "50000000000005176",
+   "distribution": {
+    "leaderTimeunitsAllocation": "100",
+    "validatorTimeunitsAllocation": "200",
+    "appealRounds": "0",
+    "executionBudgetPerRound": "25000000000000000",
+    "executionConsumed": "0",
+    "totalMessageFees": "0",
+    "rotations": [
+     "1"
+    ],
+    "maxPriceGenPerTimeUnit": "2",
+    "storageFeeMaxGasPrice": "300000000",
+    "receiptFeeMaxGasPrice": "300000000"
+   },
+   "observed": null,
+   "estimateError": "Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nDetails: execution failed\nVersion: viem@2.58.10",
+   "submitError": null
+  }
+ ]
+}

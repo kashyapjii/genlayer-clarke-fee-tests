@@ -1,0 +1,97 @@
+{
+ "network": "testnet-clarke",
+ "cli": "genlayer 0.40.3",
+ "ranAt": "2026-12-07T07:16:14.681Z",
+ "rows": [
+  {
+   "case": "no profile, --fee-preset low",
+   "command": "genlayer estimate-fees --fee-preset low --json",
+   "ok": true,
+   "feeValue": "4000000000010352",
+   "appealRounds": "0",
+   "rotations": [
+    "3"
+   ],
+   "executionBudgetPerRound": "1000000000000000",
+   "error": null
+  },
+  {
+   "case": "no profile, --fee-preset high",
+   "command": "genlayer estimate-fees --fee-preset high --json",
+   "ok": true,
+   "feeValue": "4000000000010352",
+   "appealRounds": "0",
+   "rotations": [
+    "3"
+   ],
+   "executionBudgetPerRound": "1000000000000000",
+   "error": null
+  },
+  {
+   "case": "deploy profile, low",
+   "command": "genlayer estimate-fees --fee-profile fee-profile.studio.json --fee-preset low --json",
+   "ok": true,
+   "feeValue": "196630000006470",
+   "appealRounds": "0",
+   "rotations": [
+    "1"
+   ],
+   "executionBudgetPerRound": "98315000000000",
+   "error": null
+  },
+  {
+   "case": "deploy profile, standard",
+   "command": "genlayer estimate-fees --fee-profile fee-profile.studio.json --fee-preset standard --json",
+   "ok": true,
+   "feeValue": "491575000041661",
+   "appealRounds": "1",
+   "rotations": [
+    "1",
+    "1"
+   ],
+   "executionBudgetPerRound": "98315000000000",
+   "error": null
+  },
+  {
+   "case": "deploy profile, high",
+   "command": "genlayer estimate-fees --fee-profile fee-profile.studio.json --fee-preset high --json",
+   "ok": true,
+   "feeValue": "786520000112500",
+   "appealRounds": "2",
+   "rotations": [
+    "1",
+    "1",
+    "1"
+   ],
+   "executionBudgetPerRound": "98315000000000",
+   "error": null
+  },
+  {
+   "case": "deploy profile, --appeal-rounds 5",
+   "command": "genlayer estimate-fees --fee-profile fee-profile.studio.json --appeal-rounds 5 --json",
+   "ok": true,
+   "feeValue": "1671355001109250",
+   "appealRounds": "5",
+   "rotations": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "executionBudgetPerRound": "98315000000000",
+   "error": null
+  },
+  {
+   "case": "method profile (set_small), standard",
+   "command": "genlayer estimate-fees 0x3686d82081a0398196822CA2149D0569110001ad set_small --args hi --fee-profile fee-profile.studio.json --fee-preset standard --json",
+   "ok": false,
+   "feeValue": null,
+   "appealRounds": null,
+   "rotations": null,
+   "executionBudgetPerRound": null,
+   "error": "The method \"gen_call\" does not exist / is not available."
+  }
+ ]
+}

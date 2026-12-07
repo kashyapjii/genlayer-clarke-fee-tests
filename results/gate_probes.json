@@ -1,0 +1,284 @@
+[
+ {
+  "network": "bradbury-phase3",
+  "consensus": "0x0f4F0e05475723790E4a2ed0598370783C300926",
+  "feeManager": "0x8E8B6194020dB1CbEf9C6c9dcFeE8FfF1e5E33c3",
+  "policy": {
+   "enabled": true,
+   "genPerTimeUnit": "1",
+   "storageUnitPrice": "250000000",
+   "receiptGasPrice": "10000000",
+   "executionBudgetFloor": "2484080000000",
+   "timeUnitOverlayBps": "0"
+  },
+  "baselineFeeValue": "2000000000005176",
+  "probedAt": "2026-12-07T07:01:24.647Z",
+  "from": "0x48f97cbe0BB2b4Fb1709792127EDc9038ED583F2",
+  "cases": [
+   {
+    "network": "bradbury-phase3",
+    "id": "G00",
+    "case": "baseline: SDK estimate, exact feeValue",
+    "feeValue": "2000000000005176",
+    "quoteRevert": null,
+    "outcome": "would-submit",
+    "gas": "2778831"
+   },
+   {
+    "network": "bradbury-phase3",
+    "id": "G01",
+    "case": "underfunded: feeValue = required - 1 wei",
+    "feeValue": "2000000000005175",
+    "quoteRevert": null,
+    "outcome": "reverts",
+    "selector": "0x8d53e553",
+    "name": "InsufficientFees",
+    "signature": "InsufficientFees()",
+    "meaning": "Total fees provided do not cover the operation",
+    "args": []
+   },
+   {
+    "network": "bradbury-phase3",
+    "id": "G02",
+    "case": "feeValue = 0 with a fee distribution",
+    "feeValue": "0",
+    "quoteRevert": null,
+    "outcome": "reverts",
+    "selector": "0x8d53e553",
+    "name": "InsufficientFees",
+    "signature": "InsufficientFees()",
+    "meaning": "Total fees provided do not cover the operation",
+    "args": []
+   },
+   {
+    "network": "bradbury-phase3",
+    "id": "G03",
+    "case": "overfunded: feeValue = 10x required",
+    "feeValue": "20000000000051760",
+    "quoteRevert": null,
+    "outcome": "would-submit",
+    "gas": "2779519"
+   },
+   {
+    "network": "bradbury-phase3",
+    "id": "G04",
+    "case": "storage price ceiling below live price",
+    "feeValue": "2000000000005176",
+    "quoteRevert": {
+     "selector": "0xb4132db3",
+     "name": "MaxPriceExceeded",
+     "signature": "MaxPriceExceeded(uint256,uint256)",
+     "meaning": "A current fee-unit price exceeds the caller's ceiling (`globalPrice`, `userMax`)",
+     "args": [
+      "250000000",
+      "249999999"
+     ]
+    },
+    "outcome": "reverts",
+    "selector": "0xb4132db3",
+    "name": "MaxPriceExceeded",
+    "signature": "MaxPriceExceeded(uint256,uint256)",
+    "meaning": "A current fee-unit price exceeds the caller's ceiling (`globalPrice`, `userMax`)",
+    "args": [
+     "250000000",
+     "249999999"
+    ]
+   },
+   {
+    "network": "bradbury-phase3",
+    "id": "G05",
+    "case": "receipt price ceiling below live price",
+    "feeValue": "2000000000005176",
+    "quoteRevert": null,
+    "outcome": "reverts",
+    "selector": "0xb4132db3",
+    "name": "MaxPriceExceeded",
+    "signature": "MaxPriceExceeded(uint256,uint256)",
+    "meaning": "A current fee-unit price exceeds the caller's ceiling (`globalPrice`, `userMax`)",
+    "args": [
+     "10000000",
+     "9999999"
+    ]
+   },
+   {
+    "network": "bradbury-phase3",
+    "id": "G05b",
+    "case": "receipt price ceiling = 1 wei",
+    "feeValue": "2000000000005176",
+    "quoteRevert": null,
+    "outcome": "reverts",
+    "selector": "0xb4132db3",
+    "name": "MaxPriceExceeded",
+    "signature": "MaxPriceExceeded(uint256,uint256)",
+    "meaning": "A current fee-unit price exceeds the caller's ceiling (`globalPrice`, `userMax`)",
+    "args": [
+     "10000000",
+     "1"
+    ]
+   },
+   {
+    "network": "bradbury-phase3",
+    "id": "G06",
+    "case": "GEN-per-time-unit ceiling = 0 (below live price of 1 wei)",
+    "feeValue": "2000000000002588",
+    "quoteRevert": null,
+    "outcome": "reverts",
+    "selector": "0x632be5a1",
+    "name": "FeeValueMustBeNonZero",
+    "signature": "FeeValueMustBeNonZero(uint256)",
+    "meaning": "A required fee field was zero (field index)",
+    "args": [
+     "4"
+    ]
+   },
+   {
+    "network": "bradbury-phase3",
+    "id": "G07",
+    "case": "validUntil already expired (now - 1h)",
+    "feeValue": "2000000000005176",
+    "quoteRevert": null,
+    "outcome": "would-submit",
+    "gas": "2778918"
+   },
+   {
+    "network": "bradbury-phase3",
+    "id": "G08",
+    "case": "validUntil = now + 5s (near expiry)",
+    "feeValue": "2000000000005176",
+    "quoteRevert": null,
+    "outcome": "would-submit",
+    "gas": "2779519"
+   },
+   {
+    "network": "bradbury-phase3",
+    "id": "G09",
+    "case": "executionBudgetPerRound = 0",
+    "feeValue": "5176",
+    "quoteRevert": null,
+    "outcome": "reverts",
+    "selector": "0x632be5a1",
+    "name": "FeeValueMustBeNonZero",
+    "signature": "FeeValueMustBeNonZero(uint256)",
+    "meaning": "A required fee field was zero (field index)",
+    "args": [
+     "3"
+    ]
+   },
+   {
+    "network": "bradbury-phase3",
+    "id": "G10",
+    "case": "executionBudgetPerRound = policy floor - 1",
+    "feeValue": "4968160005174",
+    "quoteRevert": null,
+    "outcome": "reverts",
+    "selector": "0x305e533c",
+    "name": "BudgetTooLow",
+    "signature": "BudgetTooLow()",
+    "meaning": "Provided budget is below the minimum required",
+    "args": []
+   },
+   {
+    "network": "bradbury-phase3",
+    "id": "G11",
+    "case": "executionBudgetPerRound = policy floor",
+    "feeValue": "4968160005176",
+    "quoteRevert": null,
+    "outcome": "would-submit",
+    "gas": "2779273"
+   },
+   {
+    "network": "bradbury-phase3",
+    "id": "G12",
+    "case": "appealRounds=1 but rotations has 1 entry (shape mismatch)",
+    "feeValue": "6000000000015528",
+    "quoteRevert": null,
+    "outcome": "reverts",
+    "selector": "0x2b4f0027",
+    "name": "InvalidAppealRounds",
+    "signature": "InvalidAppealRounds()",
+    "meaning": "Configured appeal-rounds value is invalid",
+    "args": []
+   },
+   {
+    "network": "bradbury-phase3",
+    "id": "G13",
+    "case": "leaderTimeunitsAllocation = 0",
+    "feeValue": "2000000000004705",
+    "quoteRevert": null,
+    "outcome": "reverts",
+    "selector": "0x632be5a1",
+    "name": "FeeValueMustBeNonZero",
+    "signature": "FeeValueMustBeNonZero(uint256)",
+    "meaning": "A required fee field was zero (field index)",
+    "args": [
+     "1"
+    ]
+   },
+   {
+    "network": "bradbury-phase3",
+    "id": "G14",
+    "case": "validatorTimeunitsAllocation = 0",
+    "feeValue": "2000000000000470",
+    "quoteRevert": null,
+    "outcome": "reverts",
+    "selector": "0x632be5a1",
+    "name": "FeeValueMustBeNonZero",
+    "signature": "FeeValueMustBeNonZero(uint256)",
+    "meaning": "A required fee field was zero (field index)",
+    "args": [
+     "2"
+    ]
+   },
+   {
+    "network": "bradbury-phase3",
+    "id": "G15",
+    "case": "totalMessageFees=1e15 but feeValue covers round fees only",
+    "feeValue": "2000000000005176",
+    "quoteRevert": null,
+    "outcome": "reverts",
+    "selector": "0x8d53e553",
+    "name": "InsufficientFees",
+    "signature": "InsufficientFees()",
+    "meaning": "Total fees provided do not cover the operation",
+    "args": []
+   },
+   {
+    "network": "bradbury-phase3",
+    "id": "G16",
+    "case": "numOfInitialValidators = 4 (not a protocol size)",
+    "feeValue": "2000000000005176",
+    "quoteRevert": null,
+    "outcome": "reverts",
+    "selector": "0xc4be27c5",
+    "name": "InvalidNumOfValidators",
+    "signature": "InvalidNumOfValidators()",
+    "meaning": "Validator count is invalid",
+    "args": []
+   },
+   {
+    "network": "bradbury-phase3",
+    "id": "G17",
+    "case": "maxRotations = 0 with rotations [1]",
+    "feeValue": "2000000000005176",
+    "quoteRevert": null,
+    "outcome": "would-submit",
+    "gas": "2758309"
+   },
+   {
+    "network": "bradbury-phase3",
+    "id": "G18",
+    "case": "no fees at all (legacy, pre-Phase-3 style)",
+    "feeValue": "0",
+    "quoteRevert": null,
+    "outcome": "reverts",
+    "selector": "0x632be5a1",
+    "name": "FeeValueMustBeNonZero",
+    "signature": "FeeValueMustBeNonZero(uint256)",
+    "meaning": "A required fee field was zero (field index)",
+    "args": [
+     "1"
+    ]
+   }
+  ]
+ }
+]
