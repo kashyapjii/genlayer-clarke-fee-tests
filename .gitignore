@@ -1,4 +1,4 @@
-node_modules/
+node_modules
 vendor/
 __pycache__/
 .pytest_cache/
