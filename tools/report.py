@@ -3,7 +3,7 @@
     python tools/report.py          # rewrite the files
     python tools/report.py --check  # exit 1 if they are out of date (used in CI)
 """
-import html, json, pathlib, sys
+import html, json, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 RES = ROOT / "results"
@@ -37,19 +37,38 @@ def live_rows():
         else:
             outcome = " / ".join(x for x in (t.get("status"), t.get("result")) if x)
         q = t.get("appealQuote")
-        appeal = f"bond {q['bond']} + funding {gen(q['funding'])}" if q else "-"
+        if t.get("appeal"):
+            ap = t["appeal"]
+            back = int(t["refundMoves"][-1]["amount"]) if len(t.get("refundMoves") or []) > 1 else None
+            appeal = f"appealed: paid {gen(ap['charge'])}" + (f", {gen(back)} back" if back is not None else "") + f" ({link(ap.get('evmHash'), 'appeal tx')})"
+        elif q and t.get("status") == "ACCEPTED":
+            appeal = f"quote: bond {q['bond']} + funding {gen(q['funding'])}"
+        else:
+            appeal = "-"
+        if t.get("refund") is not None:
+            refund = gen(t["refund"])
+        elif t.get("txId"):
+            refund = "window open"
+        else:
+            refund = "n/a (not admitted)"
+        if t.get("consumed") is not None:
+            consumed = f"{int(t['consumed']):,} wei"
+        elif t.get("l2Cost") not in (None, "0"):
+            consumed = f"{int(t['l2Cost']):,} wei (L2 gas only)"
+        else:
+            consumed = "0"
         rows.append({
             "id": t["id"], "case": t["case"], "preset": t.get("preset") or "low", "fee": gen(t["feeValue"]),
-            "outcome": outcome, "refund": gen(t.get("refund")) if t.get("refund") is not None else "window open",
-            "appeal": appeal, "evm": t.get("evmHash"), "txId": t.get("txId"),
+            "outcome": outcome, "refund": refund, "consumed": consumed,
+            "appeal": appeal, "evm": t.get("evmHash"), "settle": t.get("settlementEvmHash"), "txId": t.get("txId"),
         })
     return st, rows
 
 
 def md_live(rows):
-    out = ["| ID | Case | Preset | feeValue | Outcome | Refund | Appeal quote | Explorer |", "|---|---|---|---|---|---|---|---|"]
+    out = ["| ID | Case | Preset | feeValue | Outcome | Refunded | Consumed | Appeal | Submit tx | Settle tx |", "|---|---|---|---|---|---|---|---|---|---|"]
     for r in rows:
-        out.append(f"| {r['id']} | {r['case']} | {r['preset']} | {r['fee']} | {r['outcome']} | {r['refund']} | {r['appeal']} | {link(r['evm'])} |")
+        out.append(f"| {r['id']} | {r['case']} | {r['preset']} | {r['fee']} | {r['outcome']} | {r['refund']} | {r['consumed']} | {r['appeal']} | {link(r['evm'])} | {link(r['settle'])} |")
     return "\n".join(out)
 
 
@@ -74,11 +93,14 @@ def build():
     clarke = j("live_state.clarke.json")
     c00 = clarke["txs"][0]
     finalized = sum(1 for t in st["txs"] if t.get("status") == "FINALIZED")
+    cancelled = sum(1 for t in st["txs"] if t.get("status") == "CANCELED")
+    refused = sum(1 for t in st["txs"] if not t.get("txId"))
     head = (f"Network: Bradbury Phase 3 consensus `{st['consensus']}` / FeeManager `{st['feeManager']}` on chain 4221. "
             f"Test contract `{st['contract']}`, sender `{st['account']}`. "
             f"Live policy: genPerTimeUnit {st['policy']['genPerTimeUnit']} wei, storageUnitPrice {st['policy']['storageUnitPrice']}, "
             f"receiptGasPrice {st['policy']['receiptGasPrice']}, executionBudgetFloor {st['policy']['executionBudgetFloor']}. "
-            f"{finalized}/{len(rows)} finalized at last collect.")
+            f"At the last collect: {finalized} finalized, {cancelled} cancelled, {refused} not admitted. "
+            "Consumed = feeValue + appeal paid − FeesRefunded (the L2 gas of each submission is separate).")
     live = md_live(rows)
     gates = md_gates()
     results_md = f"""# Results
@@ -123,12 +145,19 @@ def page(rows, gates_md, sim, par, st):
     def cell(s):
         return html.escape(str(s))
 
+    def mdlinks(text):
+        parts = re.split(r"\[([^\]]+)\]\(([^)]+)\)", text)
+        out = ""
+        for i, x in enumerate(parts):
+            out += html.escape(x) if i % 3 == 0 else ('<a href="%s">%s</a>' % (parts[i + 1], html.escape(x)) if i % 3 == 1 else "")
+        return out
+
     def alink(h):
         return '<a href="%s/tx/%s">%s…</a>' % (EXPLORER, h, h[:10]) if h else "-"
     trs = "\n".join(
         f"<tr><td>{cell(r['id'])}</td><td>{cell(r['case'])}</td><td>{cell(r['preset'])}</td><td>{cell(r['fee'])}</td>"
-        f"<td>{cell(r['outcome'])}</td><td>{cell(r['refund'])}</td><td>{cell(r['appeal'])}</td>"
-        f"<td>{alink(r['evm'])}</td></tr>" for r in rows)
+        f"<td>{cell(r['outcome'])}</td><td>{cell(r['refund'])}</td><td>{cell(r['consumed'])}</td><td>{mdlinks(r['appeal'])}</td>"
+        f"<td>{alink(r['evm'])}</td><td>{alink(r['settle'])}</td></tr>" for r in rows)
     g = j("gate_probes.json")[0]
     gtrs = "\n".join(
         f"<tr><td>{c['id']}</td><td>{cell(c['case'])}</td><td>{cell(c['outcome'] if c['outcome'] != 'reverts' else 'reverts ' + c['name'] + '(' + ', '.join(c.get('args') or []) + ')')}</td></tr>"
@@ -154,7 +183,7 @@ The live matrix therefore ran on the Bradbury Phase 3 deployment on the same cha
 <span class="k"><b>{len(g['cases'])}</b>gate probes</span><span class="k"><b>{sim['invariant_failures']}/{sim['paths']}</b>simulator paths fail its own invariant checker</span></div>
 <h2>Live matrix (Bradbury Phase 3, chain 4221)</h2>
 <p>Contract <code>{st['contract']}</code>, sender <code>{st['account']}</code>.</p>
-<table><tr><th>ID</th><th>Case</th><th>Preset</th><th>feeValue</th><th>Outcome</th><th>Refund</th><th>Appeal quote</th><th>Explorer</th></tr>
+<table><tr><th>ID</th><th>Case</th><th>Preset</th><th>feeValue</th><th>Outcome</th><th>Refunded</th><th>Consumed</th><th>Appeal</th><th>Submit tx</th><th>Settle tx</th></tr>
 {trs}</table>
 <h2>Submission gates</h2>
 <table><tr><th>ID</th><th>Probe</th><th>Result</th></tr>{gtrs}</table>

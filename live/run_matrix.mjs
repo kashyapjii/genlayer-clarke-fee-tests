@@ -10,7 +10,7 @@
 //
 // Keys: GL_PRIVATE_KEY, or GL_KEYSTORE + GL_KEYSTORE_PW_FILE.  Nothing is printed.
 import fs from 'fs';
-import { parseAbi } from 'viem';
+import { parseAbi, pad } from 'viem';
 import { createClient, encodeInternalMessageFeeParams, deriveInternalMessageCallKey } from 'genlayer-js';
 import { testnetClarke, testnetBradbury } from 'genlayer-js/chains';
 import { loadAccount, J, pc, EXPLORER, sleep } from './lib.mjs';
@@ -26,6 +26,8 @@ const label = netName === 'bradbury' ? 'bradbury-phase3' : 'clarke';
 const RES = new URL('../results/', import.meta.url).pathname;
 const STATE = RES + `live_state.${label}.json`;
 const CODE = fs.readFileSync(new URL('../contracts/fee_probe.py', import.meta.url), 'utf8');
+const FEES_REFUNDED = '0xf5c9499466599a9c201c4b00cfd411510fccee310767d6b1c549cd651fdcac02'; // FeesRefunded(bytes32 indexed txId, address indexed sender, uint256 amount)
+const CANCEL_REFUND = '0x35daab22efa9a8905099fe3b30003dc302e10c0971015a7916426dd095e967ee'; // fee escrow refund on cancel (txId, sender, amount); emitted by 0xf80d6551…
 const APPEAL_QUOTE_ABI = parseAbi(['function estimateLatestAppealCharge(bytes32 _txId) view returns (uint256 decisionId, uint256 bond, uint256 funding, uint256 appealDeadline)']);
 const load = () => (fs.existsSync(STATE) ? JSON.parse(fs.readFileSync(STATE, 'utf8')) : { network: label, txs: [] });
 const save = (s) => fs.writeFileSync(STATE, J(s, 1));
@@ -168,45 +170,22 @@ if (mode === 'collect') {
     if (t.status !== 'FINALIZED' && lc?.resolutionAction === 'Finalize' && cw) {
       try { await cw.finalizeTransaction({ txId: t.txId }); t.finalizedByUs = true; } catch (e) { t.finalizeError = String(e.message).slice(0, 200); }
     }
-    if ((t.status === 'FINALIZED' || t.status === 'CANCELED') && t.refund === undefined && t.block) {
-      // refund = positive balance moves of the sender in blocks that carry this txId's logs (after submission)
-      const logs = await retry(() => pc.request({ method: 'eth_getLogs', params: [{ fromBlock: '0x' + (t.block + 1).toString(16), toBlock: 'latest', topics: [null, t.txId] }] }));
-      const blocks = [...new Set(logs.map((l) => Number(l.blockNumber)))];
-      let refund = 0n; const moves = [];
-      for (const b of blocks) {
-        const [x, y] = await Promise.all([pc.getBalance({ address: st.account, blockNumber: BigInt(b - 1) }), pc.getBalance({ address: st.account, blockNumber: BigInt(b) })]);
-        const evmHash = logs.find((l) => Number(l.blockNumber) === b).transactionHash;
-        const rc = await retry(() => pc.getTransactionReceipt({ hash: evmHash }));
-        const ownGas = rc.from.toLowerCase() === st.account.toLowerCase() ? rc.gasUsed * rc.effectiveGasPrice : 0n; // our own finalize call
-        const delta = y - x + ownGas;
-        if (delta > 0n) { refund += delta; moves.push({ block: b, delta: delta.toString(), evmHash, ownFinalizeGas: ownGas.toString() }); }
-        await sleep(250);
-      }
-      t.refund = refund.toString(); t.refundMoves = moves;
-      t.consumed = (BigInt(t.feeValue) - refund).toString();
+    if ((t.status === 'FINALIZED' || t.status === 'CANCELED') && !['FeesRefunded', 'cancel-refund-event'].includes(t.refundSource) && t.block) {
+      // refund = ConsensusMain FeesRefunded(txId, sender, amount) events for this txId.  An appeal the sender
+      // funded is refunded through the same event, so consumed = feeValue + appeal charge - refunds.
+      // A cancelled tx emits no FeesRefunded; its deposit comes back through the fee escrow's
+      // (txId, sender, amount) event 0x35daab22… next to ConsensusMain's TransactionCancelled.
+      const q = t.status === 'CANCELED' ? { topics: [CANCEL_REFUND, t.txId, pad(st.account.toLowerCase())] } : { address: chain.consensusMainContract.address, topics: [FEES_REFUNDED, t.txId, pad(st.account.toLowerCase())] };
+      const logs = await retry(() => pc.request({ method: 'eth_getLogs', params: [{ fromBlock: '0x' + t.block.toString(16), toBlock: 'latest', ...q }] }));
+      const moves = logs.map((l) => ({ block: Number(l.blockNumber), amount: BigInt(l.data).toString(), evmHash: l.transactionHash }));
+      const refund = moves.reduce((x, m) => x + BigInt(m.amount), 0n);
+      t.refund = refund.toString(); t.refundMoves = moves; t.refundSource = t.status === 'CANCELED' ? 'cancel-refund-event' : 'FeesRefunded';
+      t.consumed = (BigInt(t.feeValue) + BigInt(t.appeal?.charge ?? 0) - refund).toString();
+      t.settlementEvmHash = moves.length ? moves[moves.length - 1].evmHash : null;
     }
     console.log(t.id, t.status, t.result, t.resolutionAction, 'refund', t.refund ?? '-');
     save(st);
     await sleep(500);
-  }
-  // Several of our txs can settle in the same block (E03 + E04 were cancelled together), so a block's
-  // balance delta is the sum of their refunds.  Split such a delta in proportion to each tx's feeValue.
-  const byBlock = {};
-  for (const t of st.txs) for (const m of t.refundMoves ?? []) (byBlock[m.block] ??= []).push(t);
-  for (const t of st.txs) {
-    if (!t.refundMoves?.length) continue;
-    let refund = 0n;
-    for (const m of t.refundMoves) {
-      const sharers = byBlock[m.block];
-      const total = BigInt(m.blockDelta ?? m.delta);
-      if (sharers.length > 1) {
-        const w = sharers.reduce((a, x) => a + BigInt(x.feeValue), 0n);
-        m.blockDelta = total.toString(); m.sharedWith = sharers.filter((x) => x !== t).map((x) => x.id);
-        m.delta = (total * BigInt(t.feeValue) / w).toString();
-      }
-      refund += BigInt(m.delta);
-    }
-    t.refund = refund.toString(); t.consumed = (BigInt(t.feeValue) - refund).toString();
   }
   save(st);
 }

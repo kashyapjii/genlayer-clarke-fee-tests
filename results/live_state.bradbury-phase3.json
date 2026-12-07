@@ -29,7 +29,7 @@
    "l2GasUsed": "4568070",
    "l2GasCost": "45680700000000",
    "submittedAt": "2026-12-07T07:12:57.641Z",
-   "status": "ACCEPTED",
+   "status": "FINALIZED",
    "result": "FINISHED_WITH_RETURN",
    "consensus": "MAJORITY_AGREE",
    "rounds": "0",
@@ -40,7 +40,18 @@
     "funding": "2000000000014923",
     "appealDeadline": "1796629390",
     "quotedAt": 1796628127
-   }
+   },
+   "refund": "1997500560003882",
+   "refundMoves": [
+    {
+     "block": 866781,
+     "amount": "1997500560003882",
+     "evmHash": "0x4ee35238cd6fd5d948ccfe85593b11084c55688b1631a090f796dce31e8863cf"
+    }
+   ],
+   "consumed": "2499440001294",
+   "refundSource": "FeesRefunded",
+   "settlementEvmHash": "0x4ee35238cd6fd5d948ccfe85593b11084c55688b1631a090f796dce31e8863cf"
   },
   {
    "id": "W01",
@@ -78,7 +89,7 @@
    "block": 866354,
    "l2GasUsed": "2050612",
    "l2GasCost": "20506120000000",
-   "status": "ACCEPTED",
+   "status": "FINALIZED",
    "result": "FINISHED_WITH_RETURN",
    "consensus": "MAJORITY_AGREE",
    "rounds": "1",
@@ -99,7 +110,23 @@
     "funding": "2000000000017064",
     "appealDeadline": "1796629413",
     "quotedAt": 1796628129
-   }
+   },
+   "refund": "3997524060017166",
+   "refundMoves": [
+    {
+     "block": 866784,
+     "amount": "1997524060003889",
+     "evmHash": "0x179547b31300163de7f6b63851b8a3f8e0f7db90795fbc31c614a0d8f694f84b"
+    },
+    {
+     "block": 866784,
+     "amount": "2000000000013277",
+     "evmHash": "0x179547b31300163de7f6b63851b8a3f8e0f7db90795fbc31c614a0d8f694f84b"
+    }
+   ],
+   "consumed": "2475940004333",
+   "refundSource": "FeesRefunded",
+   "settlementEvmHash": "0x179547b31300163de7f6b63851b8a3f8e0f7db90795fbc31c614a0d8f694f84b"
   },
   {
    "id": "W02",
@@ -137,7 +164,7 @@
    "block": 866358,
    "l2GasUsed": "2050552",
    "l2GasCost": "20505520000000",
-   "status": "ACCEPTED",
+   "status": "FINALIZED",
    "result": "FINISHED_WITH_RETURN",
    "consensus": "MAJORITY_AGREE",
    "rounds": "0",
@@ -148,7 +175,18 @@
     "funding": "2000000000014923",
     "appealDeadline": "1796629418",
     "quotedAt": 1796628131
-   }
+   },
+   "refund": "1997516310003882",
+   "refundMoves": [
+    {
+     "block": 866787,
+     "amount": "1997516310003882",
+     "evmHash": "0x333809f3151deec0411182914e53ac8debe02d1aa12e90a4cc29d8ae71347fe7"
+    }
+   ],
+   "consumed": "2483690001294",
+   "refundSource": "FeesRefunded",
+   "settlementEvmHash": "0x333809f3151deec0411182914e53ac8debe02d1aa12e90a4cc29d8ae71347fe7"
   },
   {
    "id": "W03",
@@ -186,7 +224,7 @@
    "block": 866360,
    "l2GasUsed": "2050564",
    "l2GasCost": "20505640000000",
-   "status": "ACCEPTED",
+   "status": "FINALIZED",
    "result": "FINISHED_WITH_RETURN",
    "consensus": "MAJORITY_AGREE",
    "rounds": "0",
@@ -197,7 +235,18 @@
     "funding": "2000000000014923",
     "appealDeadline": "1796629437",
     "quotedAt": 1796628134
-   }
+   },
+   "refund": "1997407060003882",
+   "refundMoves": [
+    {
+     "block": 866789,
+     "amount": "1997407060003882",
+     "evmHash": "0x63f85be84b391b8061b780bea30781f8530b5b647b02118c532f5e493702aa59"
+    }
+   ],
+   "consumed": "2592940001294",
+   "refundSource": "FeesRefunded",
+   "settlementEvmHash": "0x63f85be84b391b8061b780bea30781f8530b5b647b02118c532f5e493702aa59"
   },
   {
    "id": "W04",
@@ -233,7 +282,7 @@
    "block": 866370,
    "l2GasUsed": "2050475",
    "l2GasCost": "20504750000000",
-   "status": "ACCEPTED",
+   "status": "FINALIZED",
    "result": "FINISHED_WITH_RETURN",
    "consensus": "MAJORITY_AGREE",
    "rounds": "0",
@@ -244,7 +293,18 @@
     "funding": "2000000000014923",
     "appealDeadline": "1796629463",
     "quotedAt": 1796628136
-   }
+   },
+   "refund": "1997522940004118",
+   "refundMoves": [
+    {
+     "block": 866793,
+     "amount": "1997522940004118",
+     "evmHash": "0x59d30fcb42482f4d239361bf53334d0caba9c87394b091fb261bbb7434684bf1"
+    }
+   ],
+   "consumed": "2477060001058",
+   "refundSource": "FeesRefunded",
+   "settlementEvmHash": "0x59d30fcb42482f4d239361bf53334d0caba9c87394b091fb261bbb7434684bf1"
   },
   {
    "id": "W05",
@@ -282,7 +342,7 @@
    "block": 866372,
    "l2GasUsed": "2096302",
    "l2GasCost": "20963020000000",
-   "status": "ACCEPTED",
+   "status": "FINALIZED",
    "result": "FINISHED_WITH_RETURN",
    "consensus": "MAJORITY_AGREE",
    "rounds": "0",
@@ -293,7 +353,18 @@
     "funding": "2000000000014923",
     "appealDeadline": "1796629480",
     "quotedAt": 1796628138
-   }
+   },
+   "refund": "1997523580003882",
+   "refundMoves": [
+    {
+     "block": 866796,
+     "amount": "1997523580003882",
+     "evmHash": "0x2bf714f37c319f64d00f7e00d811e1db19055495927c893b46e9757892c94c88"
+    }
+   ],
+   "consumed": "2476420001294",
+   "refundSource": "FeesRefunded",
+   "settlementEvmHash": "0x2bf714f37c319f64d00f7e00d811e1db19055495927c893b46e9757892c94c88"
   },
   {
    "id": "W06",
@@ -329,7 +400,7 @@
    "block": 866379,
    "l2GasUsed": "2050427",
    "l2GasCost": "20504270000000",
-   "status": "ACCEPTED",
+   "status": "FINALIZED",
    "result": "FINISHED_WITH_ERROR",
    "consensus": "MAJORITY_AGREE",
    "rounds": "0",
@@ -340,7 +411,18 @@
     "funding": "2000000000014923",
     "appealDeadline": "1796629490",
     "quotedAt": 1796628140
-   }
+   },
+   "refund": "1997524560003882",
+   "refundMoves": [
+    {
+     "block": 866799,
+     "amount": "1997524560003882",
+     "evmHash": "0x0143619371b6ee91c860aaf1b6e51ba61ff114ae5fc422d13d07969910a3585d"
+    }
+   ],
+   "consumed": "2475440001294",
+   "refundSource": "FeesRefunded",
+   "settlementEvmHash": "0x0143619371b6ee91c860aaf1b6e51ba61ff114ae5fc422d13d07969910a3585d"
   },
   {
    "id": "W07",
@@ -387,7 +469,7 @@
    "block": 866383,
    "l2GasUsed": "3043320",
    "l2GasCost": "30433200000000",
-   "status": "ACCEPTED",
+   "status": "FINALIZED",
    "result": "FINISHED_WITH_ERROR",
    "consensus": "MAJORITY_AGREE",
    "rounds": "0",
@@ -398,7 +480,18 @@
     "funding": "2000200000014923",
     "appealDeadline": "1796629514",
     "quotedAt": 1796628142
-   }
+   },
+   "refund": "3997724560009058",
+   "refundMoves": [
+    {
+     "block": 866802,
+     "amount": "3997724560009058",
+     "evmHash": "0x31b5b0647f9c236386fe4ed98ba6943806f704cc889a0f5ec7ca9fd0ef30de41"
+    }
+   ],
+   "consumed": "2475440001294",
+   "refundSource": "FeesRefunded",
+   "settlementEvmHash": "0x31b5b0647f9c236386fe4ed98ba6943806f704cc889a0f5ec7ca9fd0ef30de41"
   },
   {
    "id": "W08",
@@ -436,7 +529,7 @@
    "block": 866386,
    "l2GasUsed": "2096566",
    "l2GasCost": "20965660000000",
-   "status": "ACCEPTED",
+   "status": "FINALIZED",
    "result": "FINISHED_WITH_ERROR",
    "consensus": "MAJORITY_AGREE",
    "rounds": "0",
@@ -447,7 +540,18 @@
     "funding": "2000000000014923",
     "appealDeadline": "1796629531",
     "quotedAt": 1796628145
-   }
+   },
+   "refund": "1997524560003882",
+   "refundMoves": [
+    {
+     "block": 866806,
+     "amount": "1997524560003882",
+     "evmHash": "0x3b82a87e913bbc6f8fafac1ea28a2b04300f2b65ebcf93e02fdcfb0a63dda432"
+    }
+   ],
+   "consumed": "2475440001294",
+   "refundSource": "FeesRefunded",
+   "settlementEvmHash": "0x3b82a87e913bbc6f8fafac1ea28a2b04300f2b65ebcf93e02fdcfb0a63dda432"
   },
   {
    "id": "P01",
@@ -486,7 +590,7 @@
    "block": 866395,
    "l2GasUsed": "2099558",
    "l2GasCost": "20995580000000",
-   "status": "ACCEPTED",
+   "status": "FINALIZED",
    "result": "FINISHED_WITH_RETURN",
    "consensus": "MAJORITY_AGREE",
    "rounds": "1",
@@ -507,7 +611,23 @@
     "funding": "2000000000017064",
     "appealDeadline": "1796629555",
     "quotedAt": 1796628147
-   }
+   },
+   "refund": "4997524060038866",
+   "refundMoves": [
+    {
+     "block": 866808,
+     "amount": "4997524060030396",
+     "evmHash": "0x125d52313fc488d41f685fb9038807b611854c4a05c610410c1264fa6047296c"
+    },
+    {
+     "block": 866808,
+     "amount": "8470",
+     "evmHash": "0x125d52313fc488d41f685fb9038807b611854c4a05c610410c1264fa6047296c"
+    }
+   ],
+   "consumed": "2475940004333",
+   "refundSource": "FeesRefunded",
+   "settlementEvmHash": "0x125d52313fc488d41f685fb9038807b611854c4a05c610410c1264fa6047296c"
   },
   {
    "id": "P02",
@@ -547,7 +667,7 @@
    "block": 866397,
    "l2GasUsed": "2128464",
    "l2GasCost": "21284640000000",
-   "status": "ACCEPTED",
+   "status": "FINALIZED",
    "result": "FINISHED_WITH_RETURN",
    "consensus": "MAJORITY_AGREE",
    "rounds": "0",
@@ -558,7 +678,18 @@
     "funding": "8470",
     "appealDeadline": "1796629559",
     "quotedAt": 1796628149
-   }
+   },
+   "refund": "7997524060088706",
+   "refundMoves": [
+    {
+     "block": 866810,
+     "amount": "7997524060088706",
+     "evmHash": "0xc40f66078d4afbf64d724974edbf289447c948aaf74978e71f4ca8fb6f0fdb87"
+    }
+   ],
+   "consumed": "2475940001294",
+   "refundSource": "FeesRefunded",
+   "settlementEvmHash": "0xc40f66078d4afbf64d724974edbf289447c948aaf74978e71f4ca8fb6f0fdb87"
   },
   {
    "id": "P03",
@@ -596,7 +727,7 @@
    "block": 866399,
    "l2GasUsed": "2073377",
    "l2GasCost": "20733770000000",
-   "status": "ACCEPTED",
+   "status": "FINALIZED",
    "result": "FINISHED_WITH_RETURN",
    "consensus": "MAJORITY_AGREE",
    "rounds": "0",
@@ -607,7 +738,18 @@
     "funding": "2000000000014923",
     "appealDeadline": "1796629578",
     "quotedAt": 1796628151
-   }
+   },
+   "refund": "3997524060009058",
+   "refundMoves": [
+    {
+     "block": 866812,
+     "amount": "3997524060009058",
+     "evmHash": "0x40986b629bdf63133be722a0aad6e5fdba93ec54dce8b6e356b17211c101b9df"
+    }
+   ],
+   "consumed": "2475940001294",
+   "refundSource": "FeesRefunded",
+   "settlementEvmHash": "0x40986b629bdf63133be722a0aad6e5fdba93ec54dce8b6e356b17211c101b9df"
   },
   {
    "id": "E01",
@@ -645,7 +787,7 @@
    "block": 866403,
    "l2GasUsed": "2050571",
    "l2GasCost": "20505710000000",
-   "status": "ACCEPTED",
+   "status": "FINALIZED",
    "result": "FINISHED_WITH_ERROR",
    "consensus": "MAJORITY_AGREE",
    "rounds": "0",
@@ -656,7 +798,18 @@
     "funding": "4968160014923",
     "appealDeadline": "1796629591",
     "quotedAt": 1796628153
-   }
+   },
+   "refund": "2492720003882",
+   "refundMoves": [
+    {
+     "block": 866815,
+     "amount": "2492720003882",
+     "evmHash": "0x5fa1fa0a51d4d9f5e152fb98912c434cacc303ae76d678ef58356780121a4d15"
+    }
+   ],
+   "consumed": "2475440001294",
+   "refundSource": "FeesRefunded",
+   "settlementEvmHash": "0x5fa1fa0a51d4d9f5e152fb98912c434cacc303ae76d678ef58356780121a4d15"
   },
   {
    "id": "E02",
@@ -694,7 +847,7 @@
    "block": 866407,
    "l2GasUsed": "2050619",
    "l2GasCost": "20506190000000",
-   "status": "ACCEPTED",
+   "status": "FINALIZED",
    "result": "FINISHED_WITH_RETURN",
    "consensus": "MAJORITY_AGREE",
    "rounds": "0",
@@ -705,7 +858,18 @@
     "funding": "2000000000014923",
     "appealDeadline": "1796629613",
     "quotedAt": 1796628156
-   }
+   },
+   "refund": "19997524060050466",
+   "refundMoves": [
+    {
+     "block": 866817,
+     "amount": "19997524060050466",
+     "evmHash": "0x3afef9edfb843324b13449c885de495228afc515b2281c41a3a053cf78a3cc5b"
+    }
+   ],
+   "consumed": "2475940001294",
+   "refundSource": "FeesRefunded",
+   "settlementEvmHash": "0x3afef9edfb843324b13449c885de495228afc515b2281c41a3a053cf78a3cc5b"
   },
   {
    "id": "E03",
@@ -748,16 +912,17 @@
    "consensus": "IDLE",
    "rounds": "0",
    "resolutionAction": "NoOp",
-   "refund": "4000000000010352",
+   "refund": "2000000000005176",
    "refundMoves": [
     {
      "block": 866549,
-     "delta": "4000000000010352",
-     "evmHash": "0xe1abde2b2247543076ea9fd2d6f4b24743e71d9dc8b902e696689e2bc7f0e18f",
-     "ownFinalizeGas": "0"
+     "amount": "2000000000005176",
+     "evmHash": "0xe1abde2b2247543076ea9fd2d6f4b24743e71d9dc8b902e696689e2bc7f0e18f"
     }
    ],
-   "consumed": "-2000000000005176"
+   "consumed": "0",
+   "settlementEvmHash": "0xe1abde2b2247543076ea9fd2d6f4b24743e71d9dc8b902e696689e2bc7f0e18f",
+   "refundSource": "cancel-refund-event"
   },
   {
    "id": "E04",
@@ -800,16 +965,17 @@
    "consensus": "IDLE",
    "rounds": "0",
    "resolutionAction": "NoOp",
-   "refund": "4000000000010352",
+   "refund": "2000000000005176",
    "refundMoves": [
     {
      "block": 866549,
-     "delta": "4000000000010352",
-     "evmHash": "0xe1abde2b2247543076ea9fd2d6f4b24743e71d9dc8b902e696689e2bc7f0e18f",
-     "ownFinalizeGas": "0"
+     "amount": "2000000000005176",
+     "evmHash": "0xe1abde2b2247543076ea9fd2d6f4b24743e71d9dc8b902e696689e2bc7f0e18f"
     }
    ],
-   "consumed": "-2000000000005176"
+   "consumed": "0",
+   "settlementEvmHash": "0xe1abde2b2247543076ea9fd2d6f4b24743e71d9dc8b902e696689e2bc7f0e18f",
+   "refundSource": "cancel-refund-event"
   },
   {
    "id": "E05",
